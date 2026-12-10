@@ -14,3 +14,41 @@
 .mobile-hint{display:none}@media(max-width:850px){.mobile-hint{display:block;margin:0 0 8px;color:var(--muted);font-size:.81rem}}
 .week-picks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 17px}.week-picks a{display:block;text-decoration:none;padding:10px 13px;border-left:3px solid #82a878;background:var(--wash);border-radius:0 5px 5px 0}.week-picks b,.week-picks span{display:block}.week-picks span{color:var(--muted);font-size:.87rem}.week-picks a:hover b{text-decoration:underline}@media(max-width:580px){.week-picks{gap:5px}.week-picks a{padding:6px}.week-picks b,.week-picks span{font-size:.78rem}}
 .shopping-photos{display:flex;gap:10px;flex-wrap:wrap;margin-top:9px}.shopping-photos .thumb{width:min(192px,45%)}
+/* The photo index and route measurements share the printed guide's palette. */
+.photo-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:14px 0 15px}
+.photo-tabs button{border:1px solid var(--line);background:white;color:var(--green);border-radius:20px;padding:6px 12px;font:inherit;font-size:.86rem}
+.photo-tabs button[aria-pressed=true]{background:#234c3b;border-color:#234c3b;color:#fff}
+.photo-tabs button:disabled{color:#777;background:#f7f7f4;cursor:default}
+.photo-tabs small{opacity:.85;font-size:.78em}
+.field-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin:0 0 12px}
+.field-shot{text-align:left;min-width:0;background:#faf9f4;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;padding:0;color:inherit;font:inherit}
+.field-shot:hover,.field-shot:focus-visible{border-color:#638475}
+.field-shot img{width:100%;aspect-ratio:1.68;object-fit:cover;height:auto;display:block}
+.field-shot-caption{padding:9px 11px 10px}
+.field-shot-caption small,.field-shot-caption b{display:block}
+.field-shot-caption small{color:#546651;font-size:.74rem;letter-spacing:.03em}
+.field-shot-caption b{font-size:.94rem;font-weight:600;line-height:1.5;margin-top:2px}
+.walk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:13px 0 6px;border-block:1px solid var(--line);background:#f2f5ee}
+.walk-stats>div{padding:12px 18px}
+.walk-stats small,.walk-stats b{display:block}
+.walk-stats small{color:#4c604f;font-size:.78rem}
+.walk-stats b{font-variant-numeric:tabular-nums;font-size:clamp(1.25rem,3vw,1.8rem);color:#214d36}
+.walk-stats em{font-size:.72em;font-style:normal;font-weight:500}
+.walk-stats .walk-word{font-size:clamp(1rem,2.3vw,1.4rem);margin-top:4px}
+.walk-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:24px;align-items:start;margin:15px 0}
+.leg-table td:last-child,.dish-table td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.leg-table td span{color:#66755f}
+.elevation{margin:0 0 12px;background:#f5f7f1;padding:11px 13px;border-radius:5px}
+.elevation figcaption,.elevation div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.elevation figcaption span,.elevation div{font-size:.75rem;color:#526250}
+.elevation svg{width:100%;height:80px;display:block;margin:8px 0 5px}
+.walk-note{border-left:3px solid #8fa882;padding:7px 10px;background:var(--wash);font-size:.9rem}
+.wx-hours table{min-width:570px;font-size:.88rem;font-variant-numeric:tabular-nums}
+.wx-hours tr td:nth-child(2),.wx-hours tr td:nth-child(3),.wx-hours tr td:nth-child(4){white-space:nowrap}
+.day-caption small{font-size:.8rem;font-weight:400;margin-left:8px;color:#556657}
+.menu-images{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 16px}
+.menu-images .thumb{width:min(180px,calc(50% - 8px))}
+.dish-table small,.share-table small{display:block;font-size:.78rem;color:var(--muted);font-weight:400;margin-top:4px}
+.share-table th{width:100px}.share-table td a{font-weight:600}.share-table small a{font-weight:400}
+.chapter [data-gallery]:focus-visible,.field-shot:focus-visible{outline:3px solid #a45028;outline-offset:2px}
+@media(max-width:740px){.walk-layout{grid-template-columns:1fr;gap:10px}.field-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.walk-stats>div{padding:8px}.field-shot-caption{padding:6px 8px}.field-shot-caption b{font-size:.84rem}.photo-tabs{gap:5px}.photo-tabs button{padding:4px 8px}.dish-table{min-width:510px}.compare-table{min-width:940px}}

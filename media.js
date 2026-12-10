@@ -11,7 +11,11 @@ const photos = [
   "originalTitle": "木渎虹饮山房花园.JPG",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 960
+  "height": 960,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。",
+  "spot": "木渎古镇"
  },
  {
   "city": "suzhou",
@@ -25,7 +29,11 @@ const photos = [
   "originalTitle": "苏州灵岩山寺（大雄殿）.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 960
+  "height": 960,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 14:06。",
+  "spot": "灵岩山寺"
  },
  {
   "city": "hangzhou",
@@ -39,7 +47,11 @@ const photos = [
   "originalTitle": "China Hangzhou Nine Greeks Meandering Through a Misty Forest1.JPG",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 960
+  "height": 960,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2004:11:20 11:43（相机时钟）",
+  "kind": "景点",
+  "spot": "九溪烟树"
  },
  {
   "city": "hangzhou",
@@ -53,7 +65,11 @@ const photos = [
   "originalTitle": "Longjing tea village Hangzhou.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 853
+  "height": 853,
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2017:10:20 15:16（相机时钟）",
+  "kind": "景点",
+  "spot": "龙井村"
  },
  {
   "city": "nanjing",
@@ -67,7 +83,11 @@ const photos = [
   "originalTitle": "20260803 Xuanwu Lake and Purple Mountain.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 853
+  "height": 853,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:08:03 17:20（相机时钟）",
+  "kind": "景点",
+  "spot": "玄武湖"
  },
  {
   "city": "nanjing",
@@ -81,7 +101,11 @@ const photos = [
   "originalTitle": "20260803 Xuanwu Gate, Nanjing City Wall 01.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 853
+  "height": 853,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:08:03 17:54（相机时钟）",
+  "kind": "景点",
+  "spot": "南京明城墙"
  },
  {
   "city": "sheshan",
@@ -95,7 +119,11 @@ const photos = [
   "originalTitle": "Basilique Notre-Dame de SheShan.png",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 929
+  "height": 929,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。",
+  "spot": "西佘山"
  },
  {
   "city": "sheshan",
@@ -109,7 +137,11 @@ const photos = [
   "originalTitle": "幽径 - panoramio.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 900,
-  "height": 1200
+  "height": 1200,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:36。",
+  "spot": "佘山森林公园"
  },
  {
   "city": "westbund",
@@ -123,7 +155,11 @@ const photos = [
   "originalTitle": "Art Museum In The Setting Sun (120753261).jpeg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 853
+  "height": 853,
+  "kind": "景点",
+  "period": "傍晚",
+  "timeEvidence": "原作标题明确写有「Setting Sun」，指落日时的龙美术馆。",
+  "spot": "徐汇滨江"
  },
  {
   "city": "westbund",
@@ -137,7 +173,11 @@ const photos = [
   "originalTitle": "West Bund Museum, Shanghai, Jun 2020.jpg",
   "changes": "按网页尺寸缩放并转为 WebP；部分展示窗口会裁切。",
   "width": 1280,
-  "height": 960
+  "height": 960,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。",
+  "spot": "西岸美术馆"
  },
  {
   "city": "sheshan",
@@ -149,7 +189,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Exit_No._2_of_Sheshan_Station_of_Shanghai_Metro_Line_9_20250406.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF 17:29。"
  },
  {
   "city": "sheshan",
@@ -161,7 +204,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BD%E6%9E%97%E5%B0%8F%E5%BE%84_-_panoramio.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:49。"
  },
  {
   "city": "sheshan",
@@ -173,7 +219,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E4%BD%98%E5%B1%B1%E4%BC%91%E6%81%AF%E5%8C%BA_-_panoramio.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:33。"
  },
  {
   "city": "sheshan",
@@ -185,7 +234,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sheshan_Tianwentai.JPG",
   "width": 960,
-  "height": 638
+  "height": 638,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见日光，作者填写的日期和原图记录不一致。"
  },
  {
   "city": "sheshan",
@@ -197,7 +249,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Le_t%C3%A9lescope_de_l%27Observatoire_astronomique_historique_de_Sheshan_(Chine)_(40124934992).jpg",
   "width": 675,
-  "height": 900
+  "height": 900,
+  "kind": "景点",
+  "period": "未确认",
+  "timeEvidence": "室内望远镜，原作未说明当地拍摄时区。"
  },
  {
   "city": "sheshan",
@@ -209,7 +264,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E4%BD%98%E5%B1%B1%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E7%A7%80%E9%81%93%E8%80%85%E5%A1%94.jpg",
   "width": 670,
-  "height": 448
+  "height": 448,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原作拍摄记录 12:24。"
  },
  {
   "city": "sheshan",
@@ -221,7 +279,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:20240205_Grand_Gateway_66_at_night.jpg",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 19:43。"
  },
  {
   "city": "sheshan",
@@ -233,7 +294,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:20240205_Songhelou_at_Grand_Gateway_66.jpg",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "kind": "餐饮",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 20:17。"
  },
  {
   "city": "westbund",
@@ -245,7 +309,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Xuhui_Riverside_Shanghai.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:50。"
  },
  {
   "city": "westbund",
@@ -257,7 +324,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund.jpg",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 13:50。"
  },
  {
   "city": "westbund",
@@ -269,7 +339,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ladder_of_West_Bund_Museum_Shanghai,_Jun_2020.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "westbund",
@@ -281,7 +354,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai,Jul_2020.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "westbund",
@@ -293,7 +369,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Chinese_Dragon_Art_Museum_(120753247).jpeg",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "草地与建筑为自然光，来源时间显示不一致，无法核实当地钟点。"
  },
  {
   "city": "westbund",
@@ -305,7 +384,10 @@ const photos = [
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Lumina,_Shanghai_skyscraper.jpg",
   "width": 747,
-  "height": 1200
+  "height": 1200,
+  "kind": "购物",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF 18:30。"
  },
  {
   "city": "westbund",
@@ -317,7 +399,10 @@ const photos = [
   "licenseUrl": "https://unsplash.com/license",
   "source": "https://unsplash.com/photos/people-walk-on-elevated-walkways-in-a-modern-urban-complex-QSzUUrff_Ec",
   "width": 1100,
-  "height": 825
+  "height": 825,
+  "kind": "购物",
+  "period": "傍晚",
+  "timeEvidence": "原作页面标注 dusk、evening light，未提供可核实的当地钟点。"
  },
  {
   "city": "suzhou",
@@ -332,7 +417,10 @@ const photos = [
   "originalTitle": "苏州灵岩山景区入口.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:08。"
  },
  {
   "city": "suzhou",
@@ -347,7 +435,10 @@ const photos = [
   "originalTitle": "Wuzhong, Suzhou, Jiangsu, China - panoramio (337).jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 720,
-  "height": 960
+  "height": 960,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "suzhou",
@@ -362,7 +453,10 @@ const photos = [
   "originalTitle": "Wuzhong, Suzhou, Jiangsu, China - panoramio (196).jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:01。"
  },
  {
   "city": "suzhou",
@@ -377,14 +471,17 @@ const photos = [
   "originalTitle": "木渎严家花园1.JPG",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "suzhou",
   "area": "suzhou",
   "file": "suzhou-noodles.webp",
   "title": "苏式汤面 · 素浇头（菜式参考）",
-  "spot": "木渎午餐",
+  "spot": "同菜式参考，原图未证实拍自指南餐厅",
   "author": "Shwangtianyuan",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -392,7 +489,10 @@ const photos = [
   "originalTitle": "苏式汤面.JPG",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 717
+  "height": 717,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄钟点不代表此行程用餐时段。"
  },
  {
   "city": "suzhou",
@@ -407,7 +507,10 @@ const photos = [
   "originalTitle": "石路商业街.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "购物",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 13:56。"
  },
  {
   "city": "suzhou",
@@ -422,7 +525,10 @@ const photos = [
   "originalTitle": "Sukiya at Shilu Rainbow-20190804.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "购物",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF 17:27。"
  },
  {
   "city": "hangzhou",
@@ -437,7 +543,10 @@ const photos = [
   "originalTitle": "Jiuxi 20161004.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 600
+  "height": 600,
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2016:10:04 14:30（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "hangzhou",
@@ -452,7 +561,10 @@ const photos = [
   "originalTitle": "China Hangzhou Nine Greeks Meandering Through a Misty Forest.JPG",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2004:11:20 11:59（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "hangzhou",
@@ -467,7 +579,10 @@ const photos = [
   "originalTitle": "龙井茶园.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 538
+  "height": 538,
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2016:08:07 09:19（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "hangzhou",
@@ -482,7 +597,10 @@ const photos = [
   "originalTitle": "Longjing tea leaves.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2008:06:01 17:12（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "hangzhou",
@@ -497,7 +615,10 @@ const photos = [
   "originalTitle": "201810 Hubin Intime Mall Section A&D.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2018:10:03 09:58（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "hangzhou",
@@ -512,7 +633,10 @@ const photos = [
   "originalTitle": "20250418 COSME, Hangzhou Hubin Yintai in77.jpg",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2025:04:18 14:30（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "hangzhou",
@@ -527,7 +651,10 @@ const photos = [
   "originalTitle": "Longjing prawns in Hangzhou Restaurant 2015-07.JPG",
   "changes": "缩放并转换为 WebP，部分版式会裁切。",
   "width": 960,
-  "height": 638
+  "height": 638,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2015:07:04 12:36（相机时钟）",
+  "kind": "餐饮"
  },
  {
   "city": "nanjing",
@@ -540,7 +667,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:20220522_%E5%8D%97%E4%BA%AC%E7%AB%99%E5%8D%97%E5%B9%BF%E5%9C%BA%E4%B8%8E%E7%AB%99%E6%88%BF.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2022:05:22 12:30（相机时钟）",
+  "kind": "交通"
  },
  {
   "city": "nanjing",
@@ -553,7 +683,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B9%96%E9%A3%8E%E5%85%89-%E7%8E%AF%E6%B4%B2%E5%B2%9B%E4%B8%8E%E6%A8%B1%E6%B4%B2%E5%B2%9B%E4%B9%8B%E9%97%B4%E7%9A%84%E5%B0%8F%E6%A1%A5_-_panoramio.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2009:01:27 11:58（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "nanjing",
@@ -566,7 +699,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B9%96%E9%A3%8E%E5%85%89-%E6%A8%B1%E6%B4%B2%E5%B2%9B%E4%B8%8E%E6%A2%81%E6%B4%B2%E5%B2%9B%E7%9A%84%E8%B7%AF_-_panoramio.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2009:01:27 12:16（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "nanjing",
@@ -579,7 +715,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:20260803_Jiming_Temple_and_Nanjing_City_Wall.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:08:03 17:24（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "nanjing",
@@ -592,7 +731,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:20260803_Deji_Plaza,_Nanjing.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 683,
-  "height": 1024
+  "height": 1024,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:08:03 18:18（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "nanjing",
@@ -605,7 +747,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:Duck_blood_and_vermicelli_soup_and_salted_duck.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2023:11:23 18:50（相机时钟）",
+  "kind": "餐饮"
  },
  {
   "city": "nanjing",
@@ -618,7 +763,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Hotel,_Nanjing.jpg",
   "changes": "缩放、转为 WebP，显示时可能裁切。",
   "width": 683,
-  "height": 1024
+  "height": 1024,
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:08:03 17:58（相机时钟）",
+  "kind": "住宿"
  },
  {
   "city": "chuzhou",
@@ -630,7 +778,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%B1%B14.jpg",
   "width": 960,
   "height": 639,
-  "changes": "缩放、转为 WebP；显示时可能裁切。"
+  "changes": "缩放、转为 WebP；显示时可能裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2017:05:06 12:58（相机时钟）",
+  "kind": "景点",
+  "spot": "琅琊山"
  },
  {
   "city": "chuzhou",
@@ -642,7 +794,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%B1%B1%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8.jpg",
   "width": 960,
   "height": 639,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2017:05:06 11:22（相机时钟）",
+  "kind": "景点",
+  "spot": "琅琊山"
  },
  {
   "city": "chuzhou",
@@ -654,7 +810,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E9%86%89%E7%BF%81%E4%BA%AD%E5%89%8D%E6%99%AF.jpg",
   "width": 960,
   "height": 440,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:06（相机时钟）",
+  "kind": "景点",
+  "spot": "醉翁亭"
  },
  {
   "city": "chuzhou",
@@ -666,7 +826,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E8%B4%A4%E5%A0%82%E5%A4%96%E6%99%AF.jpg",
   "width": 960,
   "height": 440,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:23（相机时钟）",
+  "kind": "景点",
+  "spot": "醉翁亭景区"
  },
  {
   "city": "chuzhou",
@@ -678,7 +842,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E9%86%89%E7%BF%81%E4%BA%AD%E8%AE%B0.jpg",
   "width": 228,
   "height": 310,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "未确认",
+  "timeEvidence": "文件页未标明可核对的拍摄时刻",
+  "kind": "景点",
+  "spot": "醉翁亭景区"
  },
  {
   "city": "chuzhou",
@@ -690,7 +858,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E7%90%85%E7%90%8A%E9%85%A5%E7%B3%96(%E5%85%B6%E4%B8%AD%E4%B8%80%E7%A7%8D%E6%95%A3%E5%8C%85%E8%A3%85).jpg",
   "width": 960,
   "height": 438,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:01:25 14:30（相机时钟）",
+  "kind": "购物",
+  "spot": "滁州伴手礼"
  },
  {
   "city": "chuzhou",
@@ -702,7 +874,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:Chuzhou_Railway_Station,_Jun_28_2023.png",
   "width": 960,
   "height": 640,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2023:06:28 13:46（相机时钟）",
+  "kind": "交通",
+  "spot": "京沪高铁"
  },
  {
   "city": "jiaxing",
@@ -717,7 +893,10 @@ const photos = [
   "originalTitle": "20240120 Yuehe Historical Blocks 08.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 14:05（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -732,7 +911,10 @@ const photos = [
   "originalTitle": "20240120 South Lake in Jiaxing 01.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 15:32（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -747,7 +929,10 @@ const photos = [
   "originalTitle": "嘉兴南湖会景园入口, 2021-10-30.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2021:10:30 08:57（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -762,7 +947,10 @@ const photos = [
   "originalTitle": "20240120 Wanghu Pavilion in South Lake, Jiaxing.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 15:34（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -777,7 +965,10 @@ const photos = [
   "originalTitle": "20240120 Yuehe Historical Blocks 02.jpg",
   "width": 640,
   "height": 960,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 13:54（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -792,7 +983,10 @@ const photos = [
   "originalTitle": "20240120 Jiaxing Zongzi Cultural Museum.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 14:10（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "jiaxing",
@@ -807,7 +1001,10 @@ const photos = [
   "originalTitle": "20240120 Wu Fang Zhai at Yuehe.jpg",
   "width": 960,
   "height": 640,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 13:48（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "wuhu",
@@ -819,7 +1016,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:2026-09-12_%E8%8A%9C%E6%B9%96%E5%A4%A7%E9%95%9C%E6%B9%96_01.jpg",
   "width": 960,
   "height": 720,
-  "spot": "大镜湖"
+  "spot": "大镜湖",
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:55。"
  },
  {
   "city": "wuhu",
@@ -831,7 +1031,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E9%B8%A0%E5%85%B9%E5%B9%BF%E5%9C%BA20230124_06.jpg",
   "width": 960,
   "height": 720,
-  "spot": "鸠兹广场"
+  "spot": "鸠兹广场",
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "wuhu",
@@ -843,7 +1046,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:2026-05-31_Statue_of_Sun_Yat-Sen_in_Wuhu_%E8%8A%9C%E6%B9%96%E5%AD%99%E4%B8%AD%E5%B1%B1%E5%83%8F_01.jpg",
   "width": 750,
   "height": 1000,
-  "spot": "中山路步行街"
+  "spot": "中山路步行街",
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:48。"
  },
  {
   "city": "wuhu",
@@ -855,7 +1061,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E7%89%8C%E5%A4%9C%E8%89%B220111218_-_panoramio.jpg",
   "width": 960,
   "height": 405,
-  "spot": "中山路步行街"
+  "spot": "中山路步行街",
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 21:02。"
  },
  {
   "city": "wuhu",
@@ -867,7 +1076,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E5%8D%97%E4%BA%AC%E6%96%B0%E7%99%BE20230124_01.jpg",
   "width": 960,
   "height": 720,
-  "spot": "中山路1号新百大厦"
+  "spot": "中山路1号新百大厦",
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:33。"
  },
  {
   "city": "wuhu",
@@ -879,7 +1091,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:Wuhu_changhong_gate(south)2020.jpg",
   "width": 960,
   "height": 640,
-  "spot": "芜湖古城"
+  "spot": "芜湖古城",
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。"
  },
  {
   "city": "wuhu",
@@ -891,7 +1106,10 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:A_Line_2_Train_is_leaving_Jiuziguangchang_Station_in_Wuhu_2022.jpg",
   "width": 960,
   "height": 764,
-  "spot": "鸠兹广场站"
+  "spot": "鸠兹广场站",
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:55。"
  },
  {
   "city": "wuxi",
@@ -903,7 +1121,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:%E6%83%A0%E5%B1%B1%E5%8F%A4%E9%95%8720200912_12.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 09:05。"
  },
  {
   "city": "wuxi",
@@ -915,7 +1136,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:%E6%83%A0%E5%B1%B1%E5%8F%A4%E9%95%8720200912_18.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 09:16。"
  },
  {
   "city": "wuxi",
@@ -927,7 +1151,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Jichang_Garden_2.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:56。"
  },
  {
   "city": "wuxi",
@@ -939,7 +1166,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Jichang_Garden_1.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:55。"
  },
  {
   "city": "wuxi",
@@ -951,7 +1181,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wuxi_Huishan_Temple_Gate.jpg",
   "width": 960,
-  "height": 640
+  "height": 640,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:01。"
  },
  {
   "city": "wuxi",
@@ -963,7 +1196,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Xihui_Park_11.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:59。"
  },
  {
   "city": "wuxi",
@@ -975,7 +1211,10 @@ const photos = [
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Exit_6,_Huishan_Ancient_Town_Station,_Wuxi_Metro_20260813.jpg",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 14:11。"
  },
  {
   "city": "shaoxing",
@@ -990,7 +1229,10 @@ const photos = [
   "originalTitle": "Cangqiao Straight Street 01 2012-07.jpg",
   "width": 960,
   "height": 720,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2012:07:05 16:36（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "shaoxing",
@@ -1005,7 +1247,10 @@ const photos = [
   "originalTitle": "Former Residence of Lu Xun in Shaoxing 01 2018-09.jpg",
   "width": 960,
   "height": 638,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2018:09:01 16:25（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "shaoxing",
@@ -1020,7 +1265,10 @@ const photos = [
   "originalTitle": "20250717 Sanwei Shuwu.jpg",
   "width": 960,
   "height": 720,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2025:07:17 09:32（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "shaoxing",
@@ -1035,7 +1283,10 @@ const photos = [
   "originalTitle": "20250717 Baicao Yuan.jpg",
   "width": 960,
   "height": 720,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2025:07:17 11:24（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "shaoxing",
@@ -1050,7 +1301,10 @@ const photos = [
   "originalTitle": "ShaoxingXianheng.jpg",
   "width": 960,
   "height": 720,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2006:01:01 05:29（相机时钟）",
+  "kind": "餐饮"
  },
  {
   "city": "shaoxing",
@@ -1065,7 +1319,10 @@ const photos = [
   "originalTitle": "Cangqiao Straight Street 07 2012-07.jpg",
   "width": 720,
   "height": 960,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2012:07:05 16:45（相机时钟）",
+  "kind": "购物"
  },
  {
   "city": "shaoxing",
@@ -1080,7 +1337,10 @@ const photos = [
   "originalTitle": "Huangyi Qiao.jpg",
   "width": 960,
   "height": 720,
-  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。"
+  "changes": "按网页尺寸缩放并转 WebP，部分展示尺寸裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:09:03 10:05（相机时钟）",
+  "kind": "景点"
  },
  {
   "city": "zhujiajiao",
@@ -1095,7 +1355,10 @@ const photos = [
   "originalTitle": "Shanghai Qingpu - Zhujiajiao IMG 8272 Dianpu River - Fangsheng Bridge.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:35。"
  },
  {
   "city": "zhujiajiao",
@@ -1110,7 +1373,10 @@ const photos = [
   "originalTitle": "Exit No. 1 of Zhujiajiao Station of Shanghai Metro Line 17 20241229.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:56。"
  },
  {
   "city": "zhujiajiao",
@@ -1125,7 +1391,10 @@ const photos = [
   "originalTitle": "Shanghai Qingpu - Zhujiajiao IMG 8144 Caohe Street and canal.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:10。"
  },
  {
   "city": "zhujiajiao",
@@ -1140,7 +1409,10 @@ const photos = [
   "originalTitle": "朱家角北大街.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "购物",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 11:23。"
  },
  {
   "city": "zhujiajiao",
@@ -1155,7 +1427,10 @@ const photos = [
   "originalTitle": "朱家角酱园.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 773,
-  "height": 960
+  "height": 960,
+  "kind": "购物",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 11:22。"
  },
  {
   "city": "zhujiajiao",
@@ -1170,14 +1445,17 @@ const photos = [
   "originalTitle": "Zhujiajiao - Stone Arch Bridge and Pavilion at Kezhi Garden.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 652,
-  "height": 960
+  "height": 960,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 13:12。"
  },
  {
   "city": "zhujiajiao",
   "area": "zhujiajiao",
   "file": "zhujiajiao-pork.webp",
   "title": "朱家角 · 荷叶蒸肉（本地菜式参考）",
-  "spot": "朱家角",
+  "spot": "朱家角本地菜式参考，未注明店名",
   "author": "Gisling",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1185,7 +1463,10 @@ const photos = [
   "originalTitle": "朱家角荷叶蒸肉.JPG",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "原作记录菜品，未标餐厅和可复核的当地用餐时段。"
  },
  {
   "city": "zhujiajiao",
@@ -1200,7 +1481,10 @@ const photos = [
   "originalTitle": "课植园.jpg",
   "changes": "缩放并转为WebP，部分展示尺寸裁切。",
   "width": 960,
-  "height": 720
+  "height": 720,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 11:51。"
  },
  {
   "city": "hefei",
@@ -1212,7 +1496,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:Baogong_Park_2.jpg",
   "width": 960,
   "height": 540,
-  "changes": "缩放、转为 WebP；显示时可能裁切。"
+  "changes": "缩放、转为 WebP；显示时可能裁切。",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:23 05:35（相机时钟）",
+  "kind": "景点",
+  "spot": "包公园"
  },
  {
   "city": "hefei",
@@ -1224,7 +1512,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:B%C4%81o_Park,_H%C3%A9f%C3%A9i_(15711584909).jpg",
   "width": 480,
   "height": 800,
-  "changes": "缩放、转为 WebP；显示时可能裁切。"
+  "changes": "缩放、转为 WebP；显示时可能裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2010:05:30 09:05（相机时钟）",
+  "kind": "景点",
+  "spot": "包公园"
  },
  {
   "city": "hefei",
@@ -1236,7 +1528,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E5%8C%85%E5%85%AC%E5%9B%AD.jpg",
   "width": 960,
   "height": 540,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:26 07:23（相机时钟）",
+  "kind": "景点",
+  "spot": "包公园"
  },
  {
   "city": "hefei",
@@ -1248,7 +1544,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%90%88%E8%82%A5%E5%8C%85%E5%85%AC%E5%9B%AD%E6%B8%85%E9%A3%8E%E9%98%81.jpg",
   "width": 576,
   "height": 1024,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:26 07:03（相机时钟）",
+  "kind": "景点",
+  "spot": "包公园"
  },
  {
   "city": "hefei",
@@ -1260,7 +1560,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E5%8C%85%E5%85%AC%E7%A5%A0,_2010-10-16_01.jpg",
   "width": 960,
   "height": 720,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2010:10:16 10:01（相机时钟）",
+  "kind": "景点",
+  "spot": "包公祠"
  },
  {
   "city": "hefei",
@@ -1272,7 +1576,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E6%B7%AE%E6%B2%B3%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97.jpg",
   "width": 960,
   "height": 540,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:26 10:27（相机时钟）",
+  "kind": "购物",
+  "spot": "淮河路步行街"
  },
  {
   "city": "hefei",
@@ -1284,7 +1592,11 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E9%B8%BF%E7%AB%A0%E5%BA%9C%E9%97%A8(%E5%90%88%E8%82%A5%E6%B7%AE%E6%B2%B3%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97)_-_panoramio_(1).jpg",
   "width": 960,
   "height": 720,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2010:10:15 21:20（相机时钟）",
+  "kind": "景点",
+  "spot": "李鸿章故居"
  },
  {
   "city": "hefei",
@@ -1296,7 +1608,1318 @@ const photos = [
   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E6%B7%AE%E6%B2%B3%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E7%9A%84%E9%9B%95%E5%A1%91_-_panoramio.jpg",
   "width": 960,
   "height": 720,
-  "changes": "缩放、转为WebP；显示时可能裁切。"
+  "changes": "缩放、转为WebP；显示时可能裁切。",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2010:10:15 21:23（相机时钟）",
+  "kind": "购物",
+  "spot": "淮河路步行街"
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-hill-morning.webp",
+  "title": "上午的西佘山，山脊上的天文台与圣母大殿",
+  "author": "三斤",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sheshan_hill_Songjiang_District_Shanghai.jpg",
+  "width": 1000,
+  "height": 497,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:32。",
+  "spot": "佘山山体远景",
+  "newPhoto": true
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-east-lookout.webp",
+  "title": "从东佘山林间向山下远望",
+  "author": "Hans Anning",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E4%BD%98%E5%B1%B1%E8%BF%9C%E6%9C%9B_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:31。",
+  "spot": "东佘山观景处",
+  "newPhoto": true
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-magnetic-observatory.webp",
+  "title": "西佘山地磁观测台旧址的庭院",
+  "author": "Fayhoo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sheshan_Dici_Guancetai.JPG",
+  "width": 960,
+  "height": 638,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 11:10。",
+  "spot": "西佘山地磁观测台旧址外观",
+  "newPhoto": true
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-mall-escalators.webp",
+  "title": "港汇恒隆广场中庭的交叉扶梯（2009年）",
+  "author": "韩笃一",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+  "source": "https://commons.wikimedia.org/wiki/File:Escalators_in_Grand_Gateway_Plaza_Shanghai.JPG",
+  "width": 787,
+  "height": 1050,
+  "kind": "购物",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:34。",
+  "spot": "徐家汇港汇恒隆广场内",
+  "newPhoto": true
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-twin-towers.webp",
+  "title": "从徐家汇绿地望向亮灯的港汇双塔（2016年）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201609_The_Grand_Gateway_from_Xujiahui_Many_Park.jpg",
+  "width": 598,
+  "height": 900,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 19:17。",
+  "spot": "徐家汇港汇恒隆广场远景",
+  "newPhoto": true
+ },
+ {
+  "city": "sheshan",
+  "file": "sheshan-songhelou-set.webp",
+  "title": "港汇松鹤楼上桌的苏式面与炒鳝丝",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240205_Set-meal_served_at_Songhelou.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "餐饮",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 20:01。",
+  "spot": "港汇恒隆广场松鹤楼面馆实拍",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-tank-colonnade.webp",
+  "title": "油罐艺术中心园区，晴天里的建筑与长廊",
+  "author": "Tigerzeng",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_01.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:54。",
+  "spot": "徐汇滨江上海油罐艺术中心",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-slow-lane.webp",
+  "title": "西岸漫游线，江岸旁的林荫道",
+  "author": "Nanhuajiaren",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20260501%E8%A5%BF%E5%B2%B8%E6%BC%AB%E6%B8%B8%E7%BA%BF_01.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 16:52。",
+  "spot": "徐汇滨江西岸漫游线首段",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-dusk-riverbank.webp",
+  "title": "徐汇滨江，夕阳穿过江岸的树梢",
+  "author": "Weixi Zeng",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flowers_and_distant_buildings_at_dusk_-_panoramio.jpg",
+  "width": 960,
+  "height": 530,
+  "kind": "景点",
+  "period": "傍晚",
+  "timeEvidence": "原题写明 dusk，原图 EXIF 18:01，画面可见落日。",
+  "spot": "龙腾大道滨江步道北段",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-night-crane.webp",
+  "title": "徐汇滨江，路灯下的码头塔吊（2011年）",
+  "author": "Weixi Zeng",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lanes_and_crane_near_Longteng_Ave._,Xuhui_Riverside_-_panoramio.jpg",
+  "width": 675,
+  "height": 900,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原图可见全黑天空与路灯；相机时区未标，按画面识别夜景。",
+  "spot": "徐汇滨江龙腾大道北段旧码头",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-salmon-bagel.webp",
+  "title": "三文鱼奶油奶酪贝果配酸豆（同菜式参考）",
+  "author": "FranHogan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bagel_and_salmon.jpg",
+  "width": 960,
+  "height": 939,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，非西岸梦中心 BegL 店内实拍",
+  "newPhoto": true
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-pork-knuckle.webp",
+  "title": "德式烤猪肘配酸菜、土豆（同菜式参考）",
+  "author": "Takeaway",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Schweinshaxe_Chiang_Mai.JPG",
+  "width": 960,
+  "height": 731,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，摄于清迈 Hofbräuhaus 餐厅",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-waterfront-morning.webp",
+  "title": "早上八点的朱家角，河埠与临水街屋",
+  "author": "Lloyd Tudor",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zhujiajiao_ancient_water_town,_Nr._Shanghai,_China_-_2.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 08:07。",
+  "spot": "朱家角古镇水岸",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-food-stands.webp",
+  "title": "朱家角古镇的熟食摊与摊主（2009年）",
+  "author": "Jacob Ehnmark from Tokyo",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Food_market_in_Zhujiajiao_(3989102771).jpg",
+  "width": 960,
+  "height": 637,
+  "kind": "购物",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 13:35。",
+  "spot": "朱家角古镇食品市集实拍",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-zongzi-making.webp",
+  "title": "朱家角古镇里现包粽子（2005年）",
+  "author": "Augapfel",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lady_makes_zongzi_in_Zhujiajiao,_Shanghai_by_Augapfel.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 12:46。",
+  "spot": "朱家角本地实拍；摊名未注明",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-qing-post.webp",
+  "title": "大清邮局，西湖街上的红砖立面",
+  "author": "Bjoertvedt",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Qingpu_-_Zhujiajiao_IMG_8151_Qing_Dynasty_Post_Office.jpg",
+  "width": 787,
+  "height": 1050,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:14。",
+  "spot": "朱家角大清邮局",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-stone-bridge.webp",
+  "title": "从水面看中观音桥与两岸民居",
+  "author": "Bjoertvedt",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Qingpu_-_Zhujiajiao_IMG_8136_Zhongguanjin_Bridge.jpg",
+  "width": 960,
+  "height": 605,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:06。",
+  "spot": "朱家角古镇 · 中观音桥",
+  "newPhoto": true
+ },
+ {
+  "city": "zhujiajiao",
+  "file": "zhujiajiao-fangsheng-night.webp",
+  "title": "站在放生桥上，看河岸灯火的倒影",
+  "author": "Woong Deewaa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zhujiajiao_at_night.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原题说明夜景，原图 EXIF 17:56；拍摄于11月，画面天色已黑。",
+  "spot": "朱家角放生桥上",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-lingyan-ridge.webp",
+  "title": "灵岩山的天际线与山顶建筑",
+  "author": "CurtNeiMeng",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lingyanshan_Mountain.jpg",
+  "width": 1000,
+  "height": 563,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。",
+  "spot": "苏州灵岩山",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-imperial-wharf.webp",
+  "title": "木渎御码头，临水的碑亭",
+  "author": "Gisling",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E6%B8%8E%E9%95%87%E5%BE%A1%E7%A0%81%E5%A4%B4.JPG",
+  "width": 787,
+  "height": 1050,
+  "kind": "景点",
+  "period": "日间",
+  "timeEvidence": "原图可见自然光，来源未注明可核实的拍摄钟点。",
+  "spot": "木渎古镇御码头",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-canal-bridge.webp",
+  "title": "木渎古镇，沿香溪石桥看水巷",
+  "author": "song songroov",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wuzhong,_Suzhou,_Jiangsu,_China_-_panoramio_(198).jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 14:48。",
+  "spot": "木渎古镇山塘街香溪河畔",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-deli.webp",
+  "title": "石路总店的杜三珍熟食铺（2018年）",
+  "author": "Ohtashinichiro",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DuSanZhen_ShiLuShop_20180311.jpg",
+  "width": 960,
+  "height": 540,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 12:22。",
+  "spot": "苏州杜三珍石路总店外观",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-shilu-evening.webp",
+  "title": "石路商圈旧时的喷泉灯光（2012年，街区已改造）",
+  "author": "Nyx Ning",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%B7%9E-%E6%AD%A5%E8%A1%8C%E8%A1%97_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 20:15。",
+  "spot": "苏州石路步行街",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-hot-oil-eel.webp",
+  "title": "响油鳝糊，姜丝和热油拌鳝丝（同菜式参考）",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stir-fried_shredded_eel_with_hot_oil_and_ginger_at_Songhelou_Suzhou_Noodles,_Parkview_Green_(20210126165145).jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，摄于北京芳草地松鹤楼；非木渎午餐店",
+  "newPhoto": true
+ },
+ {
+  "city": "suzhou",
+  "file": "suzhou-dark-rice.webp",
+  "title": "江南乌米饭（同菜式参考）",
+  "author": "泠风寒声",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Cooked_Rice.jpg",
+  "width": 787,
+  "height": 1050,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，原作未注明店名",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-morning-street.webp",
+  "title": "早上八点半，惠山古镇老街上的行人",
+  "author": "西安兵马俑",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%83%A0%E5%B1%B1%E5%8F%A4%E9%95%8720200912_01.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 08:38。",
+  "spot": "惠山古镇历史街区",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-canal-front.webp",
+  "title": "惠山古镇沿河的铺面与露天桌椅",
+  "author": "西安兵马俑",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%83%A0%E5%B1%B1%E5%8F%A4%E9%95%8720200912_10.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 09:00。",
+  "spot": "惠山古镇沿河老街",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-jichang-flowers.webp",
+  "title": "寄畅园春日的花木与题石",
+  "author": "Walter Grassroot",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021%E5%B9%B44%E6%9C%88_%E6%97%A0%E9%94%A1%E9%94%A1%E6%83%A0%E5%85%AC%E5%9B%AD_10_%E5%AF%84%E7%95%85%E5%9B%AD.jpg",
+  "width": 787,
+  "height": 1050,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 12:45。",
+  "spot": "寄畅园（摄于四月）",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-garden-hall.webp",
+  "title": "寄畅园的卧云堂，木柱围起的廊下空间",
+  "author": "Huang",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Slepping-on-cloud_Hall,_Jichang_Garden.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 14:50。",
+  "spot": "无锡寄畅园卧云堂",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-spareribs.webp",
+  "title": "无锡酱排骨的色泽与摆盘（同菜式参考）",
+  "author": "王波波",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wuxi_spareribs_sauce.jpg",
+  "width": 800,
+  "height": 556,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，原作未注明餐厅",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-xiaolongbao.webp",
+  "title": "无锡小笼包的面皮与肉馅（同菜式参考）",
+  "author": "JuneAugust",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%92%AC%E4%BA%86%E4%B8%80%E5%8F%A3%E7%9A%84%E6%97%A0%E9%94%A1%E5%B0%8F%E7%AC%BC%E5%8C%85.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考；餐厅与本次行程不同，图片不用于判断目的地时段。",
+  "spot": "同菜式参考，原作未注明餐厅",
+  "newPhoto": true
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-station-evening.webp",
+  "title": "返程地标，亮灯后的无锡站南广场（2014年）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201409_South_Square_of_Wuxi_Railway_Station.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF 18:44。南广场已亮灯，画面为夜色。",
+  "spot": "无锡站南广场",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-square-monument.webp",
+  "title": "冬日上午的鸠兹广场与青铜雕塑",
+  "author": "西安兵马俑",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E9%B8%A0%E5%85%B9%E5%B9%BF%E5%9C%BA20230124_02.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 09:33。",
+  "spot": "芜湖鸠兹广场",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-lake-reflection.webp",
+  "title": "从岸边看镜湖与对岸楼阁",
+  "author": "Gmbsfd",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wuhu_Jinghu_20190510.jpg",
+  "width": 960,
+  "height": 668,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 11:40。",
+  "spot": "芜湖镜湖公园",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-lake-skyline.webp",
+  "title": "从镜湖上方看老城与远处的长江（2021年）",
+  "author": "Charlie fong",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Wuhu_from_Jinghu.jpg",
+  "width": 960,
+  "height": 287,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF 13:33。",
+  "spot": "芜湖镜湖上空",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-old-city-temple.webp",
+  "title": "芜湖古城，城隍庙内的木构殿堂",
+  "author": "源義信",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026-05-12_Wuhu_City_God_Temple_%E8%8A%9C%E6%B9%96%E5%9F%8E%E9%9A%8D%E5%BA%99_07.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF 15:33。",
+  "spot": "芜湖古城城隍庙",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-department-store.webp",
+  "title": "中山路的新百大厦，从街面看整楼（2023年）",
+  "author": "西安兵马俑",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E5%8D%97%E4%BA%AC%E6%96%B0%E7%99%BE20230124_05.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF 10:33。",
+  "spot": "芜湖中山路1号新百大厦",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-1.webp",
+  "title": "玄武湖北岸 · 南广场远望紫峰大厦夜景",
+  "author": "董辰兴",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E7%AB%99%E5%8D%97%E5%B9%BF%E5%9C%BA%E7%8E%84%E6%AD%A6%E6%B9%96%E8%BE%B9%E5%8D%97%E5%90%91%E7%B4%AB%E5%B3%B0%E5%A4%A7%E5%8E%A6%E5%A4%9C%E6%99%AF.jpg",
+  "width": 960,
+  "height": 540,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原图标题明确标注夜景；相机原始时间 22:51",
+  "spot": "南京站南广场",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-2.webp",
+  "title": "德基广场 · 夜间商场外观",
+  "author": "Farm",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Deji_Plaza_night.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图标题明确标注夜景；相机原始时间 20:24",
+  "spot": "新街口德基广场",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-3.webp",
+  "title": "南京风味 · 桂花糖芋苗（菜式参考）",
+  "author": "AddisWang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tangyumiao.JPG",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2012:02:12 17:41（相机时钟）",
+  "spot": "桂花糖芋苗（菜式参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-4.webp",
+  "title": "南京风味 · 盐水鸭（菜式参考）",
+  "author": "NNU10.24100114",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nanjing_salted_duck.JPG",
+  "width": 768,
+  "height": 1024,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:12:04 12:24（相机时钟）",
+  "spot": "盐水鸭（菜式参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-5.webp",
+  "title": "梁洲 · 湖心岛上的葡萄架",
+  "author": "江上清风1961",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B9%96%E9%A3%8E%E5%85%89-%E6%A2%81%E6%B4%B2%E5%B2%9B%E4%B8%8A%E8%91%A1%E8%90%84%E6%9E%B6_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2009:01:27 12:20（相机时钟）",
+  "spot": "玄武湖梁洲",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-6.webp",
+  "title": "玄武门边 · 入夜的玄武湖岸",
+  "author": "fish4fish",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20120731%E5%8D%97%E4%BA%AC%E7%8E%84%E6%AD%A6%E9%97%A8%E8%BE%B9%E7%8E%84%E6%AD%A6%E6%B9%96%E5%B2%B8%E5%A4%9C%E6%99%AF_-_panoramio.jpg",
+  "width": 960,
+  "height": 535,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原图标题明确标注夜景；相机原始时间 20:57",
+  "spot": "玄武门附近湖岸",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-1.webp",
+  "title": "月河街区 · 沿岸夜色",
+  "author": "Ddccxl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E6%B2%B3.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "摄影者在文件说明写明 Night view，街灯已点亮。",
+  "spot": "嘉兴月河",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-2.webp",
+  "title": "建国南路 · 五芳斋总店临街门面",
+  "author": "Alancrh",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jiaxing_wufangzhai.jpg",
+  "width": 768,
+  "height": 1024,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2008:07:03 11:39（相机时钟）",
+  "spot": "嘉兴建国南路五芳斋总店",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-3.webp",
+  "title": "月河粽子文化博物馆 · 中山芦兜粽模型",
+  "author": "猫猫的日记本",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Collections_in_Jiaxing_Zongzi_Culture_Museum_05_2013-11.JPG",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2013:11:09 15:05（相机时钟）",
+  "spot": "月河粽子文化博物馆陈列",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-4.webp",
+  "title": "嘉兴运河 · 沿河步行所见",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240120_The_Grand_Canal_in_Jiaxing.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:20 14:14（相机时钟）",
+  "spot": "嘉兴运河",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-5.webp",
+  "title": "嘉兴南站 · 返程时可见的五芳斋门店",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240109_Wu_Fang_Zhai_at_Jiaxingnan_Railway_Station.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "购物",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2024:01:09 17:31（相机时钟）",
+  "spot": "嘉兴南站五芳斋",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-visit-6.webp",
+  "title": "月河历史街区 · 商街水岸",
+  "author": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yuehe_Historic_District,_Jiaxing_2.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2021:11:13 16:24（相机时钟）",
+  "spot": "月河历史街区",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-1.webp",
+  "title": "杭州风味 · 东坡肉（菜式参考）",
+  "author": "Pauloleong2002",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dongpo_pork_(a_Hangzhou_dish).jpg",
+  "width": 960,
+  "height": 717,
+  "kind": "餐饮",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2015:10:18 19:04（相机时钟）",
+  "spot": "东坡肉（菜式参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-2.webp",
+  "title": "九溪 · 玫瑰园翡翠厅餐厅外景（历史实拍）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201405_Feicuiting_Restaurant_of_Jiuxi_Rose_Garden_Resort.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2014:05:17 18:00（相机时钟）",
+  "spot": "九溪玫瑰园翡翠厅",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-3.webp",
+  "title": "湖滨银泰 in77 · 延安路与平海路交叉口",
+  "author": "User:CatOnMars",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:In77_20230716_133521.jpg",
+  "width": 960,
+  "height": 648,
+  "kind": "购物",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2023:07:16 13:35（相机时钟）",
+  "spot": "湖滨银泰in77",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-4.webp",
+  "title": "九溪十八涧 · 林间溪岸",
+  "author": "zhiyin586@163.com",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E._%E4%B9%9D%E6%BA%AA%E5%8D%81%E5%85%AB%E6%B6%A7_-_panoramio_(9).jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:07:26 07:47（相机时钟）",
+  "spot": "九溪十八涧",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-5.webp",
+  "title": "龙井村 · 进村后的茶乡风貌",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20260424_Longjing_Village.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2026:04:24 15:16（相机时钟）",
+  "spot": "龙井村",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-visit-6.webp",
+  "title": "龙井茶 · 盖碗内的茶叶（饮品参考）",
+  "author": "Difference engine",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+  "width": 960,
+  "height": 960,
+  "kind": "餐饮",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2017:06:17 15:13（相机时钟）",
+  "spot": "龙井茶（饮品参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "shaoxing",
+  "file": "shaoxing-visit-1.webp",
+  "title": "咸亨太雕酒 · 香港陆羽茶室实拍（酒款参考）",
+  "author": "Janine Cheung",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:ShaoxingwinefromXianHengInn.jpg",
+  "width": 685,
+  "height": 1024,
+  "kind": "餐饮",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2007:08:31 19:38（相机时钟）",
+  "spot": "香港陆羽茶室拍摄的绍兴酒（酒款参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "shaoxing",
+  "file": "shaoxing-visit-2.webp",
+  "title": "鲁迅中路 · 咸亨酒店院内水景",
+  "author": "wanghongliu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%92%B8%E4%BA%A8%E9%85%92%E5%BA%97_Xian_Heng_Restaurant_-_panoramio.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:04:11 12:54（相机时钟）",
+  "spot": "绍兴咸亨酒店院内",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "shaoxing",
+  "file": "shaoxing-visit-3.webp",
+  "title": "仓桥直街 · 状元楼",
+  "author": "猫猫的日记本",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cangqiao_Straight_Street_08_2012-07.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2012:07:05 17:21（相机时钟）",
+  "spot": "仓桥直街状元楼",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "shaoxing",
+  "file": "shaoxing-visit-4.webp",
+  "title": "仓桥直街 · 冯家台门大门",
+  "author": "猫猫的日记本",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cangqiao_Straight_Street_04_2012-07.jpg",
+  "width": 768,
+  "height": 1024,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2012:07:05 16:39（相机时钟）",
+  "spot": "仓桥直街冯家台门",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "shaoxing",
+  "file": "shaoxing-visit-5.webp",
+  "title": "咸亨酒店 · 金属荷花装饰",
+  "author": "wanghongliu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%BA%97%E5%90%8D%E6%B0%94%E5%A4%A7_%E8%80%81%E9%85%92%E9%86%89%E4%BA%BA%E5%A4%9A-%E5%92%B8%E4%BA%A8%E9%85%92%E5%BA%97_lotuses_-_panoramio.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:04:11 12:49（相机时钟）",
+  "spot": "绍兴咸亨酒店",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-1.webp",
+  "title": "淮河路步行街 · 商铺夜景",
+  "author": "江上清风1961",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E6%B7%AE%E6%B2%B3%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%A4%9C%E6%99%AF_-_panoramio_(8).jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图标题明确标注夜景；相机原始时间 21:18",
+  "spot": "淮河路步行街",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-2.webp",
+  "title": "淮河路步行街 · 海亚大世界旧影",
+  "author": "江上清风1961",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E4%BA%9A%E5%A4%A7%E4%B8%96%E7%95%8C(%E5%90%88%E8%82%A5%E6%B7%AE%E6%B2%B3%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97)_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "购物",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2010:10:15 21:24（相机时钟）",
+  "spot": "淮河路步行街",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-3.webp",
+  "title": "包公园 · 包公墓",
+  "author": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E5%8C%85%E5%85%AC%E5%9B%AD%E5%86%85%E7%9A%84%E5%8C%85%E5%85%AC%E5%A2%93.jpg",
+  "width": 960,
+  "height": 540,
+  "kind": "景点",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:26 07:27（相机时钟）",
+  "spot": "包公园",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-4.webp",
+  "title": "清风阁 · 登阁眺望包河与市区",
+  "author": "钉钉",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%85%E5%85%AC%E5%9B%AD%E6%B8%85%E9%A3%8E%E9%98%81%E4%BF%AF%E7%9E%B0%E5%90%88%E8%82%A5.jpg",
+  "width": 960,
+  "height": 540,
+  "kind": "景点",
+  "period": "清晨",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2011:09:26 07:12（相机时钟）",
+  "spot": "清风阁",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-1.webp",
+  "title": "山顶远眺滁州城 · 夜景",
+  "author": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%9C%E6%99%9A%E5%B1%B1%E9%A1%B6%E8%BF%9C%E7%9C%BA%E6%BB%81%E5%B7%9E%E5%9F%8E.jpg",
+  "width": 960,
+  "height": 438,
+  "kind": "景点",
+  "period": "夜间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2019:08:24 23:38（相机时钟）",
+  "spot": "滁州山顶展望",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-2.webp",
+  "title": "徽菜 · 臭鳜鱼（菜式参考）",
+  "author": "Zheng Zhou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fermented_mandarin_fish.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2023:04:30 12:41（相机时钟）",
+  "spot": "臭鳜鱼（菜式参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true,
+  "alsoCities": [
+   "wuhu"
+  ]
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-3.webp",
+  "title": "醉翁亭景区 · 二贤堂内景",
+  "author": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E8%B4%A4%E5%A0%82%E5%86%85%E6%99%AF.jpg",
+  "width": 960,
+  "height": 438,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:23（相机时钟）",
+  "spot": "醉翁亭景区二贤堂",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-4.webp",
+  "title": "琅琊山 · 从背面看醉翁亭",
+  "author": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%86%89%E7%BF%81%E4%BA%AD%E8%83%8C%E9%9D%A2.jpg",
+  "width": 960,
+  "height": 438,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:08（相机时钟）",
+  "spot": "醉翁亭",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-5.webp",
+  "title": "醉翁亭景区 · 欧梅",
+  "author": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%AC%A7%E6%A2%85.jpg",
+  "width": 467,
+  "height": 1024,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:19（相机时钟）",
+  "spot": "醉翁亭景区欧梅",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-6.webp",
+  "title": "意在亭 · 曲水流觞",
+  "author": "橙子木",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%84%8F%E5%9C%A8%E4%BA%AD%E6%9B%B2%E6%B0%B4%E6%B5%81%E8%A7%9E.jpg",
+  "width": 960,
+  "height": 440,
+  "kind": "景点",
+  "period": "下午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2020:03:22 15:21（相机时钟）",
+  "spot": "醉翁亭景区",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "nanjing",
+  "file": "nanjing-visit-7.webp",
+  "title": "玄武湖 · 城墙一侧的湖岸",
+  "author": "jinxin@bbs.seu.edu.cn",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Xuanwulake_city_walls.jpg",
+  "width": 604,
+  "height": 451,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2006:07:13 08:35（相机时钟）",
+  "spot": "玄武湖与南京城墙",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-7.webp",
+  "title": "琅琊山 · 醉翁亭午间光影",
+  "author": "三猎",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%86%89%E7%BF%81%E4%BA%AD.jpg",
+  "width": 960,
+  "height": 639,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2017:05:06 11:53（相机时钟）",
+  "spot": "琅琊山醉翁亭",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-6.webp",
+  "title": "包公园 · 湖畔牌坊与步道",
+  "author": "rheins",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%8C%85%E5%85%AC%E5%9B%AD_-_Lord_Bao_Park_-_2014.11_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "午间",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2014:11:15 11:09（相机时钟）",
+  "spot": "合肥包公园",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hefei",
+  "file": "hefei-visit-7.webp",
+  "title": "北京餐馆的片皮烤鸭 · 配饼与葱段（菜式参考）",
+  "author": "Anagoria",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-08-27_Peking_Duck_at_Great_Wall_Restaurant_Beijing_anagoria.jpg",
+  "width": 960,
+  "height": 540,
+  "kind": "餐饮",
+  "period": "傍晚",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2016:08:27 18:42（相机时钟）",
+  "spot": "片皮烤鸭（北京店实拍，菜式参考）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "chuzhou",
+  "file": "chuzhou-visit-8.webp",
+  "title": "抵达滁州 · 从站台看高铁站房",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201606_Station_building_of_Chuzhou_Station.jpg",
+  "width": 960,
+  "height": 638,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原图 EXIF DateTimeOriginal 2016:06:15 10:09（相机时钟）",
+  "spot": "滁州高铁站（交通实景）",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-pork-zongzi.webp",
+  "title": "拆叶后的嘉兴式肉粽，可见糯米与猪肉（同款式参考）",
+  "author": "Hgoyhfct Ghsh",
+  "source": "https://commons.wikimedia.org/wiki/File:HK_food_%E7%BE%8E%E5%BF%83%E9%A3%9F%E5%93%81_Maxim%27s_Catering_%E5%98%89%E8%88%88%E7%B2%BD_Shanghai_cuisine_%E4%B8%8A%E6%B5%B7%E5%82%B3%E7%B5%B1%E9%A3%9F%E5%93%81_Zongzi_ingredients_%E6%9D%90%E6%96%99_Soy_sauce_%E9%86%AC%E6%B2%B9_pork_meat_%E8%85%A9%E8%82%89_rice_%E7%B3%AF%E7%B1%B3_ham_%E9%87%91%E8%8F%AF%E7%81%AB%E8%85%BF_mushroom_%E5%86%AC%E8%8F%87_salt_egg_%E9%B9%B9%E8%9B%8B%E9%BB%83_June_2019_SSG_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "height": 720,
+  "width": 960,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "异地同菜式实拍，不能据此判定本地用餐时段。",
+  "spot": "同款式参考，图为香港美心嘉兴粽；五芳斋大肉粽见品牌产品图。",
+  "newPhoto": true
+ },
+ {
+  "city": "wuhu",
+  "file": "wuhu-soup-dumplings.webp",
+  "title": "出笼的鸡汁小笼汤包（南京同菜式参考）",
+  "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E9%B8%A1%E6%B1%81%E6%B1%A4%E5%8C%85_(5811394807).jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "height": 720,
+  "width": 960,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "异地同菜式实拍，不能据此判定本地用餐时段。",
+  "spot": "同菜式参考，原作摄于南京，非芜湖耿福兴实拍。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-hubin-jixian-dusk.webp",
+  "title": "湖滨一公园 · 集贤亭日落后的晚霞",
+  "author": "饮冰室客人",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Lake_Sunset_2025.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "spot": "西湖东岸湖滨一公园集贤亭",
+  "period": "傍晚",
+  "timeEvidence": "原图说明为“西湖日落集贤亭”，EXIF 2025-06-30 19:35（夏季），画面为天光尚存、亭灯初亮。",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
+ },
+ {
+  "city": "hangzhou",
+  "file": "hangzhou-hubin-fountain-night.webp",
+  "title": "湖滨三公园 · 西湖音乐喷泉夜景（湖上远望）",
+  "author": "·˙·ChinaUli2010·.·",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C2%B7%CB%99%C2%B7ChinaUli2010%C2%B7.%C2%B7_Hangzhou_-_Westlake-Fountain_by_night_-_panoramio.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "spot": "湖滨三公园西湖音乐喷泉（远景）",
+  "period": "夜间",
+  "timeEvidence": "摄影者原图标题为“Westlake-Fountain by night”；2010年1月30日实拍。",
+  "changes": "缩放并转为 WebP，版式可能裁切。",
+  "newPhoto": true
  }
 ];
 const xhsLinks = [
