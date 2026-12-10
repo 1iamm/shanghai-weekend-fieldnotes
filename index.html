@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173931">
+<title>周末出走｜上海及周边旅行手册</title>
+<meta name="description" content="从上海出发，六条一天或两天的周末散步和徒步路线。按小时看安排，查交通、购物、吃饭、玩乐与住宿。">
+<link rel="stylesheet" href="style.css">
+<script defer src="routes.js"></script><script defer src="practical.js"></script><script defer src="media.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#destinations">跳到路线</a>
+<header class="mast"><div class="wrap navrow">
+<a class="brand" href="#top" aria-label="周末出走首页"><i class="brand-icon" aria-hidden="true"><b></b><b></b><b></b></i>周末出走</a>
+<nav aria-label="页内导航"><a href="#destinations">选目的地</a><a href="#compare">路线对比</a><a href="#details">看行程</a></nav>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="page-title">
+<div class="hero-copy"><div class="departure"><i></i>上海本地 &amp; 高铁周边</div>
+<h1 id="page-title">上海出发，<br>周末去走走<span>。</span></h1>
+<p>两条市内散步线，四条高铁出游线。<br>从上午第一站，到晚饭和落脚处。</p>
+<a class="hero-button" href="#destinations">挑一条周末路线</a>
+</div>
+<div class="hero-image"><img src="photos/linhai-1.webp" alt="临海台州府城墙沿林间山脊蜿蜒" fetchpriority="high" width="1280" height="853"><div class="hero-caption"><span class="pin"></span> 浙江临海 · 台州府城墙</div></div>
+</section>
+<section class="wrap band" id="destinations" aria-labelledby="dest-title">
+<div class="section-head"><div><p class="kicker">目的地</p><h2 id="dest-title">这周去哪儿？</h2></div>
+<div class="filters" aria-label="筛选路线"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="local" aria-pressed="false">上海本地</button><button type="button" data-filter="rail" aria-pressed="false">高铁周边</button><button type="button" data-filter="overnight" aria-pressed="false">住一晚</button></div></div>
+<div id="cards" class="cards"></div><p id="filter-count" class="sr" aria-live="polite"></p>
+</section>
+<section class="comparison" id="compare" aria-labelledby="comp-title"><div class="wrap">
+<div class="section-head"><div><p class="kicker">交通与体力</p><h2 id="comp-title">六条路线，放在一起看</h2></div></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label="路线对比，可横向滑动"><table class="compare-table"><thead><tr><th>目的地</th><th>行程</th><th>去程时间参考</th><th>怎么走</th><th>路面与强度</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<p class="fine">高铁为单程车上时间；本地路线以表内起点计时。接驳、候车时间已留在下方行程中。</p>
+</div></section>
+<section class="wrap band detail" id="details" aria-labelledby="detail-title">
+<div class="section-head"><div><p class="kicker">行程手册</p><h2 id="detail-title">分时行程与吃住购玩</h2></div></div>
+<div class="route-picks" id="route-picks" aria-label="切换目的地"></div>
+<article id="route-content"></article>
+</section>
+</main>
+<footer><div class="wrap"><div class="footer-line"><b>周末出走</b><span>资料整理于 2026 年 12 月 10 日</span></div>
+<details id="credit"><summary>实景摄影与使用许可</summary><p>照片来自 Wikimedia Commons，已缩放并转为 WebP；部分画面随版式裁切。各图沿用下列许可。图片展示拍摄时的景色。</p><ul id="credits"></ul></details>
+</div></footer>
+<noscript>请启用 JavaScript 以查看六条路线和行程表。</noscript>
+</body></html>
