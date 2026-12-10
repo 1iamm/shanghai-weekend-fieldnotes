@@ -159,7 +159,8 @@ const photos = [
   "kind": "景点",
   "period": "傍晚",
   "timeEvidence": "原作标题明确写有「Setting Sun」，指落日时的龙美术馆。",
-  "spot": "徐汇滨江"
+  "spot": "徐汇滨江",
+  "routeCaption": "同一建筑的夕照，上午抵达时光线不同。"
  },
  {
   "city": "westbund",
@@ -670,7 +671,8 @@ const photos = [
   "height": 640,
   "period": "午间",
   "timeEvidence": "原图 EXIF DateTimeOriginal 2022:05:22 12:30（相机时钟）",
-  "kind": "交通"
+  "kind": "交通",
+  "station": "南京站"
  },
  {
   "city": "nanjing",
@@ -878,7 +880,8 @@ const photos = [
   "period": "午间",
   "timeEvidence": "原图 EXIF DateTimeOriginal 2023:06:28 13:46（相机时钟）",
   "kind": "交通",
-  "spot": "京沪高铁"
+  "spot": "京沪高铁",
+  "station": "滁州站"
  },
  {
   "city": "jiaxing",
@@ -1772,7 +1775,8 @@ const photos = [
   "period": "夜间",
   "timeEvidence": "原图可见全黑天空与路灯；相机时区未标，按画面识别夜景。",
   "spot": "徐汇滨江龙腾大道北段旧码头",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "沿江工业遗存的往年夜景，日程按梦中心晚餐后返程。"
  },
  {
   "city": "westbund",
@@ -1868,7 +1872,8 @@ const photos = [
   "period": "下午",
   "timeEvidence": "原图 EXIF 15:14。",
   "spot": "朱家角大清邮局",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "西湖街大清邮局为古镇周边可选支线，主行程到西井街。"
  },
  {
   "city": "zhujiajiao",
@@ -1900,7 +1905,8 @@ const photos = [
   "period": "夜间",
   "timeEvidence": "原题说明夜景，原图 EXIF 17:56；拍摄于11月，画面天色已黑。",
   "spot": "朱家角放生桥上",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "若从放生桥方向返回，可参考此处夜色。按表预留地铁返程时间。"
  },
  {
   "city": "suzhou",
@@ -2060,7 +2066,8 @@ const photos = [
   "period": "午间",
   "timeEvidence": "原图 EXIF 12:45。",
   "spot": "寄畅园（摄于四月）",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "春日摄影，园路和展亭可供定位。"
  },
  {
   "city": "wuxi",
@@ -2124,7 +2131,8 @@ const photos = [
   "period": "夜间",
   "timeEvidence": "原图 EXIF 18:44。南广场已亮灯，画面为夜色。",
   "spot": "无锡站南广场",
-  "newPhoto": true
+  "newPhoto": true,
+  "station": "无锡站"
  },
  {
   "city": "wuhu",
@@ -2221,7 +2229,8 @@ const photos = [
   "timeEvidence": "原图标题明确标注夜景；相机原始时间 22:51",
   "spot": "南京站南广场",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "南京站南广场望湖夜景。日程傍晚休息后去湖南路用餐。"
  },
  {
   "city": "nanjing",
@@ -2238,7 +2247,8 @@ const photos = [
   "timeEvidence": "原图标题明确标注夜景；相机原始时间 20:24",
   "spot": "新街口德基广场",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "德基广场夜间外观，周日安排在白天逛。"
  },
  {
   "city": "nanjing",
@@ -2306,7 +2316,8 @@ const photos = [
   "timeEvidence": "原图标题明确标注夜景；相机原始时间 20:57",
   "spot": "玄武门附近湖岸",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "玄武门晚间湖岸，入住后可按体力短走。"
  },
  {
   "city": "jiaxing",
@@ -2340,7 +2351,8 @@ const photos = [
   "timeEvidence": "原图 EXIF DateTimeOriginal 2008:07:03 11:39（相机时钟）",
   "spot": "嘉兴建国南路五芳斋总店",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "建国南路总店的门面。主行程在月河分店买粽。"
  },
  {
   "city": "jiaxing",
@@ -2442,7 +2454,8 @@ const photos = [
   "timeEvidence": "原图 EXIF DateTimeOriginal 2014:05:17 18:00（相机时钟）",
   "spot": "九溪玫瑰园翡翠厅",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "九溪沿途建筑的历史实拍，本日午餐安排在龙井村。"
  },
  {
   "city": "hangzhou",
@@ -2680,7 +2693,8 @@ const photos = [
   "timeEvidence": "原图 EXIF DateTimeOriginal 2019:08:24 23:38（相机时钟）",
   "spot": "滁州山顶展望",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "routeCaption": "山顶夜间远景供辨认地形，当天只走山下古道与醉翁亭。"
  },
  {
   "city": "chuzhou",
@@ -2853,7 +2867,8 @@ const photos = [
   "timeEvidence": "原图 EXIF DateTimeOriginal 2016:06:15 10:09（相机时钟）",
   "spot": "滁州高铁站（交通实景）",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
+  "newPhoto": true,
+  "station": "滁州站"
  },
  {
   "city": "jiaxing",
@@ -2919,133 +2934,385 @@ const photos = [
   "period": "夜间",
   "timeEvidence": "摄影者原图标题为“Westlake-Fountain by night”；2010年1月30日实拍。",
   "changes": "缩放并转为 WebP，版式可能裁切。",
-  "newPhoto": true
- }
-];
-const xhsLinks = [
- {
-  "slug": "suzhou",
-  "title": "步行路线",
-  "keyword": "苏州 灵岩山 木渎古镇 徒步",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E8%8B%8F%E5%B7%9E+%E7%81%B5%E5%B2%A9%E5%B1%B1+%E6%9C%A8%E6%B8%8E%E5%8F%A4%E9%95%87+%E5%BE%92%E6%AD%A5"
+  "newPhoto": true,
+  "routeCaption": "三公园夜景参考。当日去一公园看落日，音乐喷泉开放场次另查。"
  },
  {
-  "slug": "suzhou",
-  "title": "沿途美食",
-  "keyword": "木渎古镇 苏式面 山塘街 美食",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9C%A8%E6%B8%8E%E5%8F%A4%E9%95%87+%E8%8B%8F%E5%BC%8F%E9%9D%A2+%E5%B1%B1%E5%A1%98%E8%A1%97+%E7%BE%8E%E9%A3%9F"
+  "city": "suzhou",
+  "file": "suzhou-rail-south-square.webp",
+  "title": "从外城河对岸看苏州站南广场的屋檐（2026年）",
+  "author": "4084470 0.smil",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:South_Square_of_Suzhou_Railway_Station_in_Jiangsu,_China_20260628_01.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "上午",
+  "timeEvidence": "原作拍摄记录 10:57。",
+  "spot": "苏州站",
+  "station": "苏州站"
  },
  {
-  "slug": "suzhou",
-  "title": "周边住宿",
-  "keyword": "木渎古镇 灵岩山 住宿",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9C%A8%E6%B8%8E%E5%8F%A4%E9%95%87+%E7%81%B5%E5%B2%A9%E5%B1%B1+%E4%BD%8F%E5%AE%BF"
+  "city": "suzhou",
+  "file": "suzhou-rail-train-platform.webp",
+  "title": "苏州站雨棚下停靠的复兴号（2024年）",
+  "author": "A Chinese ID",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CR400BF-A-5050_Train_in_Suzhou_Railway_Station,_Jiangsu,_Jul_10_2024.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:04。",
+  "spot": "苏州站",
+  "station": "苏州站"
  },
  {
-  "slug": "suzhou",
-  "title": "搜这篇笔记",
-  "keyword": "灵白线徒步｜苏州户外绕不过的山路",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E7%81%B5%E7%99%BD%E7%BA%BF%E5%BE%92%E6%AD%A5%EF%BD%9C%E8%8B%8F%E5%B7%9E%E6%88%B7%E5%A4%96%E7%BB%95%E4%B8%8D%E8%BF%87%E7%9A%84%E5%B1%B1%E8%B7%AF",
-  "note_context": "进阶线路，含灵岩山后续山路"
+  "city": "jiaxing",
+  "file": "jiaxing-rail-main-building.webp",
+  "title": "嘉兴南站站房与站前广场（2024年）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240109_Station_building_of_Jiaxingnan_Railway_Station_01.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:18。",
+  "spot": "嘉兴南站",
+  "station": "嘉兴南站"
  },
  {
-  "slug": "hangzhou",
-  "title": "步行路线",
-  "keyword": "杭州 九溪 龙井村 徒步",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9D%AD%E5%B7%9E+%E4%B9%9D%E6%BA%AA+%E9%BE%99%E4%BA%95%E6%9D%91+%E5%BE%92%E6%AD%A5"
+  "city": "jiaxing",
+  "file": "jiaxing-rail-platforms.webp",
+  "title": "亮灯后的嘉兴南站站台（2024年）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240109_Platforms_of_Jiaxingnan_Railway_Station.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:48。",
+  "spot": "嘉兴南站",
+  "station": "嘉兴南站"
  },
  {
-  "slug": "hangzhou",
-  "title": "沿途美食",
-  "keyword": "杭州 龙井村 农家菜 喝茶",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9D%AD%E5%B7%9E+%E9%BE%99%E4%BA%95%E6%9D%91+%E5%86%9C%E5%AE%B6%E8%8F%9C+%E5%96%9D%E8%8C%B6"
+  "city": "hangzhou",
+  "file": "hangzhou-rail-main-building.webp",
+  "title": "从广场看杭州东站主站房（2016年）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201604_Facade_of_Hangzhoudong_Station.JPG",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:43。",
+  "spot": "杭州东站",
+  "station": "杭州东站"
  },
  {
-  "slug": "hangzhou",
-  "title": "周边住宿",
-  "keyword": "杭州 九溪 龙井村 住宿",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9D%AD%E5%B7%9E+%E4%B9%9D%E6%BA%AA+%E9%BE%99%E4%BA%95%E6%9D%91+%E4%BD%8F%E5%AE%BF"
+  "city": "hangzhou",
+  "file": "hangzhou-rail-east-evening.webp",
+  "title": "杭州东站东侧亮灯后的站房（2020年）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:East_facade_of_Hangzhoudong_Railway_Station_20200912.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "夜间",
+  "timeEvidence": "原作拍摄记录 18:48。",
+  "spot": "杭州东站",
+  "station": "杭州东站"
  },
  {
-  "slug": "hangzhou",
-  "title": "搜这篇笔记",
-  "keyword": "杭州秋景天花板—九溪，真的美Cry了（附攻略）",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E6%9D%AD%E5%B7%9E%E7%A7%8B%E6%99%AF%E5%A4%A9%E8%8A%B1%E6%9D%BF%E2%80%94%E4%B9%9D%E6%BA%AA%EF%BC%8C%E7%9C%9F%E7%9A%84%E7%BE%8ECry%E4%BA%86%EF%BC%88%E9%99%84%E6%94%BB%E7%95%A5%EF%BC%89",
-  "note_context": "九溪沿溪机位与走法"
+  "city": "shaoxing",
+  "file": "shaoxing-rail-south-entrance.webp",
+  "title": "绍兴北站南进站口（2026年）",
+  "author": "4084470 0.smil",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shaoxingbei_Railway_Station_South_Entrance_20260301.jpg",
+  "width": 960,
+  "height": 641,
+  "kind": "交通",
+  "period": "下午",
+  "timeEvidence": "原作拍摄记录 14:06。",
+  "spot": "绍兴北站",
+  "station": "绍兴北站"
  },
  {
-  "slug": "nanjing",
-  "title": "步行路线",
-  "keyword": "南京站 玄武湖 玄武门 散步",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E5%8D%97%E4%BA%AC%E7%AB%99+%E7%8E%84%E6%AD%A6%E6%B9%96+%E7%8E%84%E6%AD%A6%E9%97%A8+%E6%95%A3%E6%AD%A5"
+  "city": "shaoxing",
+  "file": "shaoxing-rail-platform-34.webp",
+  "title": "绍兴北站3、4号站台（2025年）",
+  "author": "4084470 0.smil",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shaoxingbei_Railway_Station_Platform_3_and_4_20250719.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "上午",
+  "timeEvidence": "原作拍摄记录 08:59。",
+  "spot": "绍兴北站",
+  "station": "绍兴北站"
  },
  {
-  "slug": "nanjing",
-  "title": "沿途美食",
-  "keyword": "南京 玄武门 鸭血粉丝汤",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E5%8D%97%E4%BA%AC+%E7%8E%84%E6%AD%A6%E9%97%A8+%E9%B8%AD%E8%A1%80%E7%B2%89%E4%B8%9D%E6%B1%A4"
+  "city": "hefei",
+  "file": "hefei-rail-main-building.webp",
+  "title": "从站前广场看合肥南站正面（2024年）",
+  "author": "P. K. Koo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hefei_South_Railway_Station,_Feb_11_2024.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "下午",
+  "timeEvidence": "原作拍摄记录 16:15。",
+  "spot": "合肥南站",
+  "station": "合肥南站"
  },
  {
-  "slug": "nanjing",
-  "title": "周边住宿",
-  "keyword": "南京 玄武门 玄武湖 酒店",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E5%8D%97%E4%BA%AC+%E7%8E%84%E6%AD%A6%E9%97%A8+%E7%8E%84%E6%AD%A6%E6%B9%96+%E9%85%92%E5%BA%97"
+  "city": "hefei",
+  "file": "hefei-rail-platforms.webp",
+  "title": "旅客在合肥南站站台候车（2024年）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20240607_Platforms_of_Hefeinan_Railway_Station.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 18:25。",
+  "spot": "合肥南站",
+  "station": "合肥南站"
  },
  {
-  "slug": "nanjing",
-  "title": "搜这篇笔记",
-  "keyword": "99%游客不知道‼️玄武湖这么玩避开人潮",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=99%25%E6%B8%B8%E5%AE%A2%E4%B8%8D%E7%9F%A5%E9%81%93%E2%80%BC%EF%B8%8F%E7%8E%84%E6%AD%A6%E6%B9%96%E8%BF%99%E4%B9%88%E7%8E%A9%E9%81%BF%E5%BC%80%E4%BA%BA%E6%BD%AE",
-  "note_context": "玄武湖游览"
+  "city": "wuhu",
+  "file": "wuhu-rail-east-facade.webp",
+  "title": "芜湖站东侧站房与进站道路（2023年）",
+  "author": "西安兵马俑",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E7%AB%99%E4%B8%9C%E4%BE%A7%E7%AB%99%E6%88%BF20230125_01.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "下午",
+  "timeEvidence": "原作拍摄记录 16:40。",
+  "spot": "芜湖站",
+  "station": "芜湖站"
  },
  {
-  "slug": "sheshan",
-  "title": "步行路线",
-  "keyword": "上海 东佘山 西佘山 徒步",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E4%B8%9C%E4%BD%98%E5%B1%B1+%E8%A5%BF%E4%BD%98%E5%B1%B1+%E5%BE%92%E6%AD%A5"
+  "city": "wuhu",
+  "file": "wuhu-rail-platform-23.webp",
+  "title": "芜湖站2、3号站台间的列车（2025年）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20250801_Wuhu_Railway_Station_04.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "午间",
+  "timeEvidence": "原作拍摄记录 11:11。",
+  "spot": "芜湖站",
+  "station": "芜湖站"
  },
  {
-  "slug": "sheshan",
-  "title": "沿途美食",
-  "keyword": "上海 佘山 农家菜",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E4%BD%98%E5%B1%B1+%E5%86%9C%E5%AE%B6%E8%8F%9C"
+  "city": "wuxi",
+  "file": "wuxi-rail-north-side.webp",
+  "title": "无锡站北侧站房（2015年）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_facade_of_Wuxi_Railway_Station(North).JPG",
+  "width": 960,
+  "height": 539,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:50。",
+  "spot": "无锡站",
+  "station": "无锡站"
  },
  {
-  "slug": "sheshan",
-  "title": "周边住宿",
-  "keyword": "上海 佘山 森林公园 住宿",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E4%BD%98%E5%B1%B1+%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD+%E4%BD%8F%E5%AE%BF"
+  "city": "suzhou",
+  "file": "shanghai-rail-station-front.webp",
+  "title": "上海站南广场一侧，站名与站房玻璃立面（2015年）",
+  "author": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:201510_Shanghai_Railway_Station.JPG",
+  "width": 960,
+  "height": 539,
+  "kind": "交通",
+  "period": "傍晚",
+  "timeEvidence": "原作拍摄记录 17:12。",
+  "spot": "上海站",
+  "station": "上海站",
+  "alsoCities": [
+   "wuxi",
+   "nanjing"
+  ]
  },
  {
-  "slug": "sheshan",
-  "title": "搜这篇笔记",
-  "keyword": "上海东佘山、西佘山连走徒步攻略（带娃）",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7%E4%B8%9C%E4%BD%98%E5%B1%B1%E3%80%81%E8%A5%BF%E4%BD%98%E5%B1%B1%E8%BF%9E%E8%B5%B0%E5%BE%92%E6%AD%A5%E6%94%BB%E7%95%A5%EF%BC%88%E5%B8%A6%E5%A8%83%EF%BC%89",
-  "note_context": "两山连走"
+  "city": "jiaxing",
+  "file": "shanghai-rail-hongqiao-concourse.webp",
+  "title": "上海虹桥站候车大厅（2026年春运实拍）",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20260209_Shanghai_Hongqiao_Railway_Station_-_Interior_01.jpg",
+  "width": 960,
+  "height": 640,
+  "kind": "交通",
+  "period": "下午",
+  "timeEvidence": "原作拍摄记录 14:13。",
+  "spot": "上海虹桥站",
+  "station": "上海虹桥站",
+  "alsoCities": [
+   "hangzhou",
+   "shaoxing",
+   "chuzhou",
+   "hefei"
+  ]
  },
  {
-  "slug": "westbund",
-  "title": "步行路线",
-  "keyword": "上海 徐汇滨江 西岸美术馆 西岸梦中心 散步",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E5%BE%90%E6%B1%87%E6%BB%A8%E6%B1%9F+%E8%A5%BF%E5%B2%B8%E7%BE%8E%E6%9C%AF%E9%A6%86+%E8%A5%BF%E5%B2%B8%E6%A2%A6%E4%B8%AD%E5%BF%83+%E6%95%A3%E6%AD%A5"
+  "city": "wuhu",
+  "file": "shanghai-rail-south-station.webp",
+  "title": "上海南站圆形站房（2023年）",
+  "author": "A Chinese ID",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shanghai_South_Railway_Station,_Aug_11_2023.jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "上午",
+  "timeEvidence": "原作拍摄记录 10:34。",
+  "spot": "上海南站",
+  "station": "上海南站"
  },
  {
-  "slug": "westbund",
-  "title": "沿途美食",
-  "keyword": "上海 西岸梦中心 美食",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E8%A5%BF%E5%B2%B8%E6%A2%A6%E4%B8%AD%E5%BF%83+%E7%BE%8E%E9%A3%9F"
+  "city": "wuhu",
+  "file": "shanghai-rail-south-concourse.webp",
+  "title": "上海南站圆顶下的候车大厅（2025年）",
+  "author": "Francisco Anzola",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Shanghainan_Station_(54882220417).jpg",
+  "width": 960,
+  "height": 720,
+  "kind": "交通",
+  "period": "上午",
+  "timeEvidence": "原作拍摄记录 09:41。",
+  "spot": "上海南站",
+  "station": "上海南站"
  },
  {
-  "slug": "westbund",
-  "title": "周边住宿",
-  "keyword": "上海 龙华 徐汇滨江 酒店",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E4%B8%8A%E6%B5%B7+%E9%BE%99%E5%8D%8E+%E5%BE%90%E6%B1%87%E6%BB%A8%E6%B1%9F+%E9%85%92%E5%BA%97"
+  "city": "sheshan",
+  "file": "sheshan-forest-braised-pork.webp",
+  "title": "沪式红烧肉（森林人家同菜式参考）",
+  "author": "N509FZ",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_braised_pork_(20141106191221).JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 960,
+  "height": 717,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄时段不代表此分店用餐时段。",
+  "spot": "沪式红烧肉参考图；原作未注明摄于森林人家。",
+  "meal": "佘山森林人家"
  },
  {
-  "slug": "westbund",
-  "title": "搜这篇笔记",
-  "keyword": "西岸梦中心🈶️2个🆓儿童乐园，99%的人不知",
-  "url": "https://www.xiaohongshu.com/search_result/?keyword=%E8%A5%BF%E5%B2%B8%E6%A2%A6%E4%B8%AD%E5%BF%83%F0%9F%88%B6%EF%B8%8F2%E4%B8%AA%F0%9F%86%93%E5%84%BF%E7%AB%A5%E4%B9%90%E5%9B%AD%EF%BC%8C99%25%E7%9A%84%E4%BA%BA%E4%B8%8D%E7%9F%A5",
-  "note_context": "西岸梦中心亲子游"
+  "city": "westbund",
+  "file": "westbund-jardin-chocolate-cake.webp",
+  "title": "巧克力熔岩蛋糕配香草冰淇淋（同菜式参考）",
+  "author": "Missvain",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Dorado_Kitchen_-_December_2025_-_Sarah_Stierch_07.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄时段不代表此分店用餐时段。",
+  "spot": "拍摄于美国索诺马 El Dorado Kitchen，同菜式参考。",
+  "meal": "小小花园（西岸滨江店）"
+ },
+ {
+  "city": "westbund",
+  "file": "westbund-jardin-shrimp-pasta.webp",
+  "title": "虾仁芦笋意面（同菜式参考）",
+  "author": "Liat Portal（Commons 账号 HaJunkiyada）",
+  "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Pappardelle_with_Shrimp_and_Asparagus.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 750,
+  "height": 1000,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄时段不代表此分店用餐时段。",
+  "spot": "作者自制的虾仁芦笋宽面；本店餐点见到店相册。",
+  "meal": "小小花园（西岸滨江店）"
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-xiuzhang-street.webp",
+  "title": "去新万鑫吃面经过的绣嶂街（2020年街景）",
+  "author": "西安兵马俑",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%83%A0%E5%B1%B1%E5%8F%A4%E9%95%8720200912_21.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 960,
+  "height": 720,
+  "kind": "景点",
+  "period": "上午",
+  "timeEvidence": "原作拍摄记录 09:34；2020年9月12日。",
+  "spot": "实拍惠山古镇绣嶂街；镜头位置距 OSM 绣嶂街中心线约3米，店在同街74号。",
+  "meal": "新万鑫银丝面（惠山古镇店）"
+ },
+ {
+  "city": "wuxi",
+  "file": "wuxi-scallion-noodles.webp",
+  "title": "葱油拌面（新万鑫金钩葱油拌面做法参考）",
+  "author": "Suginami",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%91%B1%E8%8A%B1%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "width": 960,
+  "height": 540,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄时段不代表此分店用餐时段。",
+  "spot": "葱油拌面参考图，未核实拍摄门店及虾米配料。",
+  "meal": "新万鑫银丝面（惠山古镇店）"
+ },
+ {
+  "city": "jiaxing",
+  "file": "jiaxing-lap-meat-claypot.webp",
+  "title": "双腊煲仔饭，腊肠与腊肉（捞王同菜式参考）",
+  "author": "Alpha from Melbourne, Australia",
+  "source": "https://commons.wikimedia.org/wiki/File:%E8%85%8A%E5%91%B3%E7%85%B2%E4%BB%94%E9%A5%AD_Chinese_Sausage_and_Cured_Pork_Hotpot_Rice_-_First_Taste_(2238752684).jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 960,
+  "height": 720,
+  "kind": "餐饮",
+  "period": "未确认",
+  "timeEvidence": "同菜式参考，拍摄时段不代表此分店用餐时段。",
+  "spot": "拍摄于 First Taste 餐厅，展示腊肠、腊肉煲仔饭搭配。",
+  "meal": "捞王锅物料理（嘉兴南湖万象天地店）"
  }
 ];

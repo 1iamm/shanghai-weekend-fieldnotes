@@ -4,7 +4,7 @@
   const link=(label,url)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
   const duration=r=>r.days===1?'一日往返':'两天一晚';
   const photoByFile=new Map(photos.map(p=>[p.file,p]));
-  const album=id=>photos.filter(p=>hasPhoto(p,id));
+  const album=id=>photos.filter(p=>p.city===id||(p.alsoCities||[]).includes(id));
   const nav=(g,place)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(place)}&city=${encodeURIComponent(g.city)}&src=weekendguide`;
   const routeRef=id=>`#route-${id}`;
   const dayName=day=>day===1?'12 月 12 日 · 周六':'12 月 13 日 · 周日';
@@ -12,7 +12,6 @@
   const budgetLines=g=>[['往返铁路',[g.budget.rail,g.budget.rail]],['市内交通',g.budget.local],['门票',g.budget.tickets],['餐饮与补给',g.budget.food],['住宿分摊',g.budget.room]];
   const total=g=>{const sums=budgetLines(g).reduce(([low,high],[,range])=>[low+range[0],high+range[1]],[0,0]);return money(...sums)};
   const img=(p,cls='')=>`<img class="${cls}" src="photos/${esc(p.file)}" alt="${esc(p.title)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async">`;
-  const photoButton=p=>`<button class="thumb" type="button" data-photo="${esc(p.file)}" aria-label="放大照片：${esc(p.title)}">${img(p)}<span>${esc(p.title.split(' · ').slice(-1)[0])}</span></button>`;
   const words={0:'晴',1:'大部晴',2:'局部多云',3:'阴',45:'雾',48:'雾凇',51:'零星细雨',53:'细雨',55:'较密细雨',56:'冻毛毛雨',57:'冻毛毛雨',61:'小雨',63:'中雨',65:'大雨',66:'冻雨',67:'冻雨',71:'小雪',73:'中雪',75:'大雪',77:'雪粒',80:'阵雨',81:'较强阵雨',82:'强阵雨',85:'阵雪',86:'强阵雪',95:'雷雨',96:'雷雨夹冰雹',99:'强雷雨夹冰雹'};
   const weather=g=>forecastSnapshot.sites[g.id];
   const temp=(w,i)=>`${Math.round(w.temperature_2m_min[i])}–${Math.round(w.temperature_2m_max[i])}°C`;
@@ -34,7 +33,7 @@
     if(temp<=15)return '长袖＋可脱的薄抓绒或针织层；步行升温时开拉链，停下时加外层。';
     return '长袖配轻外套，步行时可收起中层，傍晚再穿上。';
   }
-  const hasPhoto=(p,id)=>p.city===id||(p.alsoCities||[]).includes(id);
+
   const photoGroups=[
     ['晨间',p=>['清晨','早晨','上午'].includes(p.period)],
     ['午间与下午',p=>['中午','午间','下午'].includes(p.period)],
@@ -48,29 +47,6 @@
   function walkGain(g){
     if(g.field.ascent)return g.field.ascent;
     return hills.has(g.id)?`模型累计约 ${totalGain(g.field.walks)} m`:'以平路为主';
-  }
-  function photoCollection(g){
-    const list=album(g.id);
-    return `<section class="chapter" id="photos-section"><div class="block-head"><h4>沿途实景相册</h4><span>${list.length} 张可放大</span></div><p class="fine">按原图的拍摄时段看风景，点开照片可见地点、时段依据和摄影来源。夜景供选景，返程时间见行程表。</p><div class="photo-tabs" aria-label="筛选照片" role="group"><button type="button" data-gallery="精选" aria-pressed="true">精选</button>${photoGroups.map(([t,test])=>`<button type="button" data-gallery="${t}" aria-pressed="false"${list.some(test)?'':' disabled'}>${t} <small>${list.filter(test).length}</small></button>`).join('')}<button type="button" data-gallery="全部" aria-pressed="false">全部 ${list.length}</button></div><div id="field-gallery" class="field-gallery" aria-live="polite"></div></section>`;
-  }
-  function refreshGallery(g,value='精选'){
-    const available=album(g.id);
-    const fresh=[...available].sort((a,b)=>Number(!!b.newPhoto)-Number(!!a.newPhoto));
-    let selected=[];
-    if(value==='精选'){
-      for(const [label,test] of photoGroups){
-        const choices=fresh.filter(p=>test(p)&&!selected.includes(p));
-        const scene=choices.find(p=>p.kind==='景点')||choices.find(p=>['购物','交通','住宿'].includes(p.kind)&&/街|广场|沿岸|店外|江边|建筑|车站/.test(p.title))||choices[0];
-        const pic=label==='餐饮'||label==='购物'?choices[0]:scene;
-        if(pic)selected.push(pic);
-      }
-      for(const p of fresh)if(selected.length<6&&!selected.includes(p))selected.push(p);
-    }else{
-      const match=photoGroups.find(([label])=>label===value);
-      selected=match?fresh.filter(match[1]):fresh;
-    }
-    get('field-gallery').innerHTML=selected.map(p=>`<button type="button" data-photo="${esc(p.file)}" class="field-shot">${img(p)}<span class="field-shot-caption"><small>${esc(p.period==='未确认'?'时段未详':p.period)} · ${esc(p.kind)}</small><b>${esc(p.title)}</b></span></button>`).join('');
-    document.querySelectorAll('[data-gallery]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gallery===value)));
   }
   function elevationGraphic(section){
     if(!section.profile?.length)return '';
@@ -96,19 +72,10 @@
   }
   function dishMenu(g){
     const rows=g.field.meals;
-    const pics=album(g.id).filter(p=>p.kind==='餐饮');
-    return `<h5 class="day-caption">单道菜多少钱</h5><div class="table-scroll"><table class="dish-table"><thead><tr><th>菜品 / 门店</th><th>单价与份量</th><th>价格出处</th></tr></thead><tbody>${rows.map(([name,dish,price,note,url])=>`<tr><th>${esc(dish)}<small>${esc(name)}</small></th><td><strong>${esc(price)}</strong></td><td>${esc(note)} ${link('查看记录',url)}</td></tr>`).join('')}</tbody></table></div>${g.field.restaurantPhotos?.length?'<p class="fine">'+g.field.restaurantPhotos.map(([t,u])=>link(t,u)).join(' · ')+'</p>':''}${pics.length?`<div class="menu-images">${pics.map(photoButton).join('')}</div>`:''}`;
+    return `<h5 class="day-caption">单道菜多少钱</h5><div class="table-scroll"><table class="dish-table"><thead><tr><th>菜品 / 门店</th><th>单价与份量</th><th>价格出处</th></tr></thead><tbody>${rows.map(([name,dish,price,note,url])=>`<tr><th>${esc(dish)}<small>${esc(name)}</small></th><td><strong>${esc(price)}</strong></td><td>${esc(note)} ${link('查看记录',url)}</td></tr>`).join('')}</tbody></table></div>${g.field.restaurantPhotos?.length?'<p class="fine">'+g.field.restaurantPhotos.map(([t,u])=>link(t,u)).join(' · ')+'</p>':''}`;
   }
-  function platformShares(g){
-    const entries=[...g.field.social];const social=g.social;
-    if(!entries.some(x=>x.url===social.douyin)){
-      entries.push({platform:'抖音',kind:/\/video\/\d+/.test(social.douyin)?'视频':'关键词搜索',title:social.douyinTitle||'路线实拍',url:social.douyin,status:''});
-    }
-    return `<section class="chapter social-section" id="social-section"><h4>小红书笔记与抖音视频</h4><div class="table-scroll"><table class="share-table"><thead><tr><th>平台 / 类型</th><th>内容与链接</th></tr></thead><tbody>${entries.map(o=>`<tr><th>${esc(o.platform)}<small>${esc(o.kind)}</small></th><td>${link(o.title,o.url)}<small>${esc(o.status||'')} ${o.source&&o.source!==o.url?link('公开出处',o.source):''}</small></td></tr>`).join('')}</tbody></table></div><p class="fine">看近期现场 ${link('小红书目的地搜索',social.xhs)} · ${link('抖音目的地搜索','https://www.douyin.com/search/'+encodeURIComponent(g.city+' '+g.name+' 周末旅行'))}。${xhsLinks.filter(x=>x.slug===g.id&&['步行路线','沿途美食','逛街购物'].includes(x.title)).map(x=>link('小红书搜'+x.title,x.url)).join(' · ')} 原作者拍摄季节和线路长度可能不同。</p></section>`;
-  }
-
   const groupList=['全部','上海本地','江苏','浙江','安徽'];
-  let filter='全部',active,map,lightbox=[],photoIndex=0;
+  let filter='全部',active,map,lightbox=[],lightboxStages=[],photoIndex=0;
   const cover=g=>photoByFile.get(g.cover)||album(g.id)[0];
   function renderOverview(){
     const list=routes.filter(g=>filter==='全部'||g.province===filter);
@@ -128,9 +95,6 @@
     <div class="outfit"><h5>出门怎么穿</h5><p><strong>07:00 体感 ${w.hours[0][0].feels.toFixed(1)}°C</strong> · ${layerFor(w.hours[0][0].feels)}</p><p>${esc(g.weatherGear)}</p><h5>装进包里</h5><ul class="pack-list">${g.pack.map(x=>`<li><label><input type="checkbox"> <span>${esc(x)}</span></label></li>`).join('')}</ul></div></div>
     ${hourlyWeather(w,g)}<div class="local-note"><b>遇雨怎么改</b><p>${esc(g.rainPlan)}</p></div>${g.special?`<p class="special">${esc(g.special)}</p>`:''}</section>`;
   }
-  function schedule(g){
-    return Array.from({length:g.days},(_,i)=>`<h5 class="day-caption">${dayName(i+1)}</h5><table class="picture-schedule"><caption class="sr">${esc(g.name)}第${i+1}天分时行程</caption><thead><tr><th>时间</th><th>地点与安排</th><th>沿途实景</th></tr></thead><tbody>${g.plan.filter(row=>row[0]===i+1).map(([,time,place,action,keyword,files])=>`<tr><th class="time" scope="row">${esc(time)}</th><td><strong>${esc(place)}</strong><p>${esc(action)}</p>${keyword?link('高德地图',nav(keyword.startsWith('上海')?{city:'上海'}:g,keyword)):''}</td><td class="pic-cell"><div>${files.map(file=>photoByFile.get(file)).filter(Boolean).map(photoButton).join('')}</div></td></tr>`).join('')}</tbody></table>`).join('');
-  }
   function transitTickets(g){
     const stamp=g.timing?`<div class="trip-clock"><span>按逐站表计时</span><b>去 ${g.timing[1]}–${g.timing[2]} · ${elapsed(g.timing[1],g.timing[2])}</b><b>返 ${g.timing[3]}–${g.timing[4]} · ${elapsed(g.timing[3],g.timing[4])}</b></div>`:'';
     const rail=g.rail.length?`<div class="table-scroll"><table class="rail-table"><thead><tr><th>日期 / 车次</th><th>区间</th><th>发车–到站</th><th>车程</th><th>二等座/人</th></tr></thead><tbody>${g.rail.map(([date,train,stations,time,length,fare,url])=>`<tr><th>${esc(date)}<small>${link(train,url)}</small></th><td>${esc(stations)}</td><td class="clock">${esc(time)}</td><td>${esc(length)}</td><td>¥${esc(fare)}</td></tr>`).join('')}</tbody></table></div><p class="fine">以上为指定日期查询示例，余票和最终成交价以 ${link('铁路 12306','https://www.12306.cn/')} 为准。购票请核对站名。</p>`:'<p class="fine">上海市内地铁与公交按程付费，无需提前订高铁票。</p>';
@@ -141,50 +105,119 @@
   }
   function practicalSection(g){
     return `<section id="food-section" class="chapter"><h4>吃饭、逛街与住宿</h4><div class="table-scroll"><table class="meal-table"><thead><tr><th>餐次</th><th>餐厅与点单</th><th>价格参考</th></tr></thead><tbody>${g.meals.map(([when,name,desc,price,url])=>`<tr><th>${esc(when)}</th><td><strong>${esc(name)}</strong><p>${esc(desc)}</p>${link('位置',nav(g,name))}</td><td>${esc(price)}<small>${link('价格来源',url)}</small></td></tr>`).join('')}</tbody></table></div>
-    ${dishMenu(g)}<table class="shop-stay"><tbody><tr><th>购物</th><td><strong>${esc(g.shop[0])}</strong><p>${esc(g.shop[1])}</p>${link('地点与资料',g.shop[2])} ${g.shopGallery?link(...g.shopGallery):''}<div class="shopping-photos">${g.shopPhotos.map(file=>photoByFile.get(file)).filter(Boolean).map(photoButton).join('')}</div></td></tr>
+    ${dishMenu(g)}<table class="shop-stay"><tbody><tr><th>购物</th><td><strong>${esc(g.shop[0])}</strong><p>${esc(g.shop[1])}</p>${link('地点与资料',g.shop[2])} ${g.shopGallery?link(...g.shopGallery):''}</td></tr>
     <tr><th>住宿</th><td><strong>${esc(g.stay[0])}</strong><p>${esc(g.stay[1])} ${esc(g.stay[2])}</p>${link('查看住宿',g.stay[3])}</td></tr></tbody></table></section>`;
   }
+  const stopHash=(g,i)=>`${routeRef(g.id)}/stop-${i+1}`;
+  function orderedAlbum(g){
+    return [...new Set(g.plan.flatMap(row=>row[5]))].map(name=>photoByFile.get(name)).filter(Boolean);
+  }
+  function routeIntro(g){
+    const first=g.plan[0],last=g.plan.at(-1);
+    const daylink=(node,label)=>`<a href="${stopHash(g,node)}"><small>第 ${node+1} 站 · ${g.days===2?(g.plan[node][0]===1?'周六 ':'周日 '):''}${esc(g.plan[node][1].split('–')[0])}</small><b>${esc(label)}</b></a>`;
+    const outbound=g.rail.length?g.rail[0][2]:g.plan[0][2],back=g.rail.length?g.rail.at(-1)[2]:last[2];
+    return `<section class="route-intro" id="overview-section"><div class="card-meta">${esc(g.province)} · ${esc(g.city)} <i></i> ${duration(g)} <i></i> ${esc(g.intensity)}</div><h3>${esc(g.name)}</h3><p>${esc(g.theme)}</p><dl class="intro-stats"><div><dt>${g.days===2?'周六出发 · 周日到达终点':'当日出发 · 行程结束'}</dt><dd>${esc(first[1].split('–')[0])} — ${esc(last[1].split('–').at(-1))}</dd></div><div><dt>全程步行预算</dt><dd>${esc(g.field.range)} km</dd></div><div><dt>成人全程人均</dt><dd>${total(g)}</dd></div><div><dt>周六气温</dt><dd>${temp(weather(g),0)}</dd></div></dl>
+      <div class="overview-way"><div><b>去程</b><span>${esc(outbound)}</span><small>${esc(g.accessOut)}</small></div><div><b>${g.rail.length||g.id==='westbund'||g.id==='zhujiajiao'?'返程':'收尾'}</b><span>${esc(back)}</span><small>${esc(g.accessBack)}</small></div></div>
+      <h4>沿途关键站</h4><nav class="key-route" aria-label="按顺序跳到关键站">${g.overview.highlights.map(h=>daylink(h.node,h.label)).join('')}</nav></section>`;
+  }
+  function mapBlock(g){
+    const pins=g.overview.geo;
+    return `<section id="map-section" class="chapter first-map"><div class="block-head"><h4>整条路线地图</h4><div class="map-toggles"><button type="button" id="map-reset" aria-pressed="true">全程</button><button type="button" id="map-walk" aria-pressed="false">放大步行段</button></div></div><div class="map-layout"><div id="interactive-map" aria-label="${esc(g.name)}往返交通和游览点地图"></div><ol id="map-legend" class="map-legend">${pins.map((p,i)=>`<li><button type="button" data-mark="${i}"><b>${esc(p.role==='origin'?'沪':p.role==='station'?'站':p.node+1)}</b><span>${esc(p.label)}<small>${esc(p.stage)} · ${esc(g.plan[p.node][1])}</small></span></button><a href="${stopHash(g,p.node)}">看此站</a></li>`).join('')}</ol></div><p class="fine">绿色虚线表示交通和游览顺序，橙色实线表示已量的步行路段。点击图钉可查导航，点击「看此站」可到对应时间、照片和攻略。</p></section>`;
+  }
   function createMap(g){
-    const points=g.mapPoints;
-    if(!window.L||!points.length){get('interactive-map').hidden=true;return;}
+    if(!window.L){get('interactive-map').hidden=true;return;}
+    const pins=g.overview.geo;
     map=L.map('interactive-map',{scrollWheelZoom:false,attributionControl:true});
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
     map.zoomControl.setPosition('topright');
-    const latLngs=points.map(p=>[p.lat,p.lon]);
-    L.polyline(latLngs,{color:'#114f36',weight:3,dashArray:'5 7',opacity:.85}).addTo(map);
-    const paths=g.field.walks.flatMap(s=>s.line?.length?[s.line]:[]);
-    paths.forEach(line=>L.polyline(line,{color:"#b65d2b",weight:4,opacity:.94}).addTo(map));
-    const markers=points.map((p,i)=>L.marker([p.lat,p.lon],{title:p.label,icon:L.divIcon({className:'geo-pin',html:`<b>${i+1}</b>`,iconSize:[27,27],iconAnchor:[13,13]})}).addTo(map).bindPopup(`<strong>${esc(p.label)}</strong><br>${link('打开高德地图',nav(g,p.label))}`));
-    const bounds=L.latLngBounds([...latLngs,...paths.flat()]);map.fitBounds(bounds,{padding:[29,24],maxZoom:15});L.control.scale({imperial:false}).addTo(map);
-    get('map-legend').onclick=e=>{const b=e.target.closest('[data-mark]');if(b){const marker=markers[Number(b.dataset.mark)];map.setView(marker.getLatLng(),Math.max(map.getZoom(),15));marker.openPopup();}};
-    get('map-reset').onclick=()=>map.fitBounds(bounds,{padding:[29,24],maxZoom:15});
+    if(typeof regionalMapData!=='undefined'){
+      map.createPane('regional-base').style.zIndex=180;
+      for(const [key,style] of Object.entries({land:{fillColor:'#f4f0df',fillOpacity:1,weight:0},lakes:{fillColor:'#bad8da',color:'#9fc3c9',weight:.8,fillOpacity:.9},rivers:{color:'#a0c6cb',weight:1.5},boundaries:{color:'#a4a28f',weight:1,dashArray:'3 5'}})){
+        L.geoJSON(regionalMapData[key],{pane:'regional-base',interactive:false,style}).addTo(map);
+      }
+      map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a>');
+    }
+    const positions=pins.map(p=>[p.lat,p.lon]);
+    const paths=g.field.walks.map(s=>s.line).filter(Boolean);
+    L.polyline(positions,{color:'#356d56',weight:2,dashArray:'5 7',opacity:.85}).addTo(map);
+    paths.forEach(line=>L.polyline(line,{color:'#ad5326',weight:4,opacity:.95}).addTo(map));
+    const shared=new Map();
+    const markers=pins.map(p=>{
+      const key=p.lat+','+p.lon;if(shared.has(key))return shared.get(key);
+      const visits=pins.filter(v=>v.lat===p.lat&&v.lon===p.lon);
+      const marker=L.marker([p.lat,p.lon],{title:p.label,icon:L.divIcon({className:'geo-pin',html:`<b>${p.role==='origin'?'沪':p.role==='station'?'站':p.node+1}</b>`,iconSize:[27,27],iconAnchor:[13,13]})}).addTo(map).bindPopup(`<strong>${esc(p.label)}</strong><br>${visits.map(v=>`<a href="${stopHash(g,v.node)}">第 ${v.node+1} 站 · ${esc(v.stage)} · ${esc(g.plan[v.node][1])}</a>`).join('<br>')}<br>${link('打开高德导航',nav(p.role==='origin'?{city:'上海'}:g,p.label))}`);
+      shared.set(key,marker);return marker;
+    });
+    const full=L.latLngBounds([...positions,...paths.flat()]);
+    const onFoot=paths.length?L.latLngBounds(paths.flat()):full;
+    function fit(whole){
+      map.fitBounds(whole?full:onFoot,{padding:[27,25],maxZoom:16,animate:false});
+      get('map-reset').setAttribute('aria-pressed',String(whole));get('map-walk').setAttribute('aria-pressed',String(!whole));
+    }
+    function revealPins(){
+      const regional=!!g.rail.length&&map.getZoom()<10;
+      for(const [key,m] of shared){
+        const p=pins.find(x=>(x.lat+','+x.lon)===key);
+        if(regional&&p.role==='visit'){if(map.hasLayer(m))map.removeLayer(m);continue;}
+        if(!map.hasLayer(m))m.addTo(map);
+        if(regional&&!m.getTooltip())m.bindTooltip(esc(p.label),{permanent:true,direction:'right',offset:[10,0],className:'hub-label'});
+        if(!regional&&m.getTooltip())m.unbindTooltip();
+      }
+    }
+    fit(true);revealPins();map.on('zoomend',revealPins);L.control.scale({imperial:false}).addTo(map);
+    get('map-legend').onclick=e=>{const b=e.target.closest('[data-mark]');if(!b)return;const m=markers[+b.dataset.mark];map.setView(m.getLatLng(),15,{animate:false});if(!map.hasLayer(m))m.addTo(map);m.openPopup();};
+    get('map-reset').onclick=()=>fit(true);get('map-walk').onclick=()=>fit(false);
+  }
+  function shot(p){
+    return `<figure class="stop-shot" data-shot="${esc(p.file)}"><button type="button" data-photo="${esc(p.file)}">${img(p)}<span>${esc(p.title)}</span></button><figcaption>${esc(p.period==='未确认'?'拍摄时段未详':p.period+'实拍')} · ${link('照片原页',p.source)}</figcaption>${p.routeCaption?`<small>${esc(p.routeCaption)}</small>`:''}</figure>`;
+  }
+  function stopPanel(g,row,i){
+    const [day,time,name,action,keyword,files]=row;const s=g.stops[i];
+    const city=keyword?.startsWith('上海')?'上海':g.city;
+    const search=keyword||name;
+    const links=[...(keyword?[['高德导航',nav({city},keyword)]]:[]),['小红书 · 地点搜索','https://www.xiaohongshu.com/search_result/?keyword='+encodeURIComponent(search)],['抖音 · 地点搜索','https://www.douyin.com/search/'+encodeURIComponent(search)]];
+    const galleryLinks=(s.galleryLinks||[]).map(([t,u])=>link(t,u)).join(' ');
+    const related=s.links.map(([t,u])=>link(t,u)).join(' ');
+    const sources=s.links.length>3?`<details class="node-sources"><summary>本站资料与价格出处（${s.links.length}）</summary><div class="stop-links">${related}</div></details>`:`<div class="stop-links">${related}</div>`;
+    const [a,b]=time.split('–');const stamp=elapsed(a,b);
+    const substops=s.parts||[];
+    const stepFiles=new Set(substops.map(q=>q.file));
+    const rest=files.filter(file=>!stepFiles.has(file));
+    const inside=substops.length?`<div class="inner-walk"><h6>站内建议顺序</h6><ol>${substops.map(q=>`<li><time>${esc(q.time)}</time><strong>${esc(q.title)}</strong><p>${esc(q.description)}</p>${q.file?shot(photoByFile.get(q.file)):''}${link('导航到这里',nav(g,q.place))}</li>`).join('')}</ol></div>`:'';
+    const facts=s.facts.length?`<table class="stop-facts"><tbody>${s.facts.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>`:'';
+    const shares=s.shares.map(x=>`<div class="stop-share"><small>${esc(x.platform)} · ${esc(x.kind)}</small>${link(x.title,x.url)}${x.status?`<span>${esc(x.status)}${x.source&&x.source!==x.url?' '+link('公开出处',x.source):''}</span>`:''}</div>`).join('');
+    return `<article id="stop-${i+1}-section" class="trip-stop" data-stop="${i+1}"><header class="stop-heading"><div><small>第 ${i+1} 站</small><time>${esc(time)}</time></div><h6>${esc(name)}</h6><span>${stamp}</span></header><div class="stop-body"><p>${esc(action)}</p>${inside}${facts}${rest.length?`<div class="stop-photos">${rest.map(f=>shot(photoByFile.get(f))).join('')}</div>`:''}${galleryLinks?`<div class="stop-links actual-album">${galleryLinks}</div>`:''}<div class="stop-links">${links.map(([t,u])=>link(t,u)).join('')}</div>${sources}${shares?`<div class="stop-shares">${shares}</div>`:''}</div></article>`;
+  }
+  function schedule(g){
+    const all=orderedAlbum(g);
+    return `<section id="plan-section" class="chapter"><div class="block-head"><h4>按时间走这条路线</h4><span>${g.plan.length} 个节点 · ${all.length} 张实景</span></div><label class="jump-stop">跳到时间节点 <select id="jump-stop"><option value="">选择一站</option>${g.plan.map(([d,t,n],i)=>`<option value="${i}">第${d}天 · ${esc(t)} · ${esc(n)}</option>`).join('')}</select></label><div id="photos-section"><div class="photo-tabs" role="group" aria-label="筛选各站照片"><button data-gallery="全部" aria-pressed="true">全部照片 ${all.length}</button>${photoGroups.map(([t,test])=>`<button data-gallery="${t}" aria-pressed="false"${all.some(test)?'':' disabled'}>${t}</button>`).join('')}</div></div>${Array.from({length:g.days},(_,d)=>`<div class="timeline-day"><h5>${dayName(d+1)}</h5>${g.plan.map((r,i)=>r[0]===d+1?stopPanel(g,r,i):'').join('')}</div>`).join('')}</section>`;
+  }
+  function refreshGallery(g,value){
+    const group=photoGroups.find(([name])=>name===value);
+    document.querySelectorAll('[data-shot]').forEach(el=>{el.hidden=!!group&&!group[1](photoByFile.get(el.dataset.shot));});
+    document.querySelectorAll('[data-gallery]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gallery===value)));
   }
   function renderRoute(g){
     if(map){map.remove();map=null;}
     active=g;get('route-select').value=g.id;
-    const pictures=album(g.id);
-    get('route-content').innerHTML=`<div class="trip-heading"><div class="card-meta">${esc(g.province)} · ${esc(g.city)} <i></i> ${duration(g)} <i></i> ${esc(g.intensity)}</div><h3>${esc(g.name)}</h3><p>${esc(g.theme.replace(/[。！]$/,''))}。${esc(g.walk.replace(/[。！]$/,''))}。</p></div>
-    <nav class="chapter-nav" aria-label="本路线章节"><a href="${routeRef(g.id)}/photos">分时相册</a><a href="${routeRef(g.id)}/walk">里程与爬升</a><a href="${routeRef(g.id)}/weather">天气与清单</a><a href="${routeRef(g.id)}/map">地图</a><a href="${routeRef(g.id)}/plan">逐时图文</a><a href="${routeRef(g.id)}/tickets">订票与预算</a><a href="${routeRef(g.id)}/food">吃住购</a><a href="${routeRef(g.id)}/social">笔记与视频</a></nav>
-    ${photoCollection(g)}${walkingPanel(g)}${weatherPanel(g)}
-    <section id="map-section" class="chapter"><div class="block-head"><h4>行程地图</h4><button class="text-button" type="button" id="map-reset">查看全图</button></div><div class="map-layout"><div id="interactive-map" aria-label="${esc(g.city)}主要游览点地图"></div><ol id="map-legend" class="map-legend">${g.mapPoints.map((p,i)=>`<li><button type="button" data-mark="${i}"><b>${i+1}</b>${esc(p.label)}</button>${link('导航',nav(g,p.label))}</li>`).join('')}</ol></div><p class="fine">橙色实线是上表已量的步行路段，绿色虚线只标游览顺序。实际步行、换乘和每一站的位置可点「高德地图」查看。</p></section>
-    <section id="plan-section" class="chapter"><div class="block-head"><h4>逐站行程与照片</h4><span>${pictures.length} 张地点与菜式实景</span></div>${schedule(g)}</section>
-    ${transitTickets(g)}${practicalSection(g)}${platformShares(g)}
-    <details class="album-details"><summary>看本路线全部 ${pictures.length} 张图</summary><div class="photo-strip">${pictures.map(photoButton).join('')}</div></details>
-    <details class="references"><summary>交通、景区与地图依据</summary><div>${g.sources.map(([n,u])=>link(n,u)).join(' ')}${g.mapPoints.map(p=>link(p.label+'坐标',p.source)).join(' ')}</div></details>`;
-    refreshGallery(g);createMap(g);
+    get('route-content').innerHTML=`${routeIntro(g)}${mapBlock(g)}<nav class="chapter-nav" aria-label="行程与资料"><a href="${routeRef(g.id)}/plan">按时出发</a><a href="${routeRef(g.id)}/weather">天气与穿衣</a><a href="${routeRef(g.id)}/walk">分段里程与爬升</a><a href="${routeRef(g.id)}/tickets">票价与总预算</a><a href="${routeRef(g.id)}/food">吃住购价格表</a></nav>${schedule(g)}${weatherPanel(g)}${walkingPanel(g)}${transitTickets(g)}${practicalSection(g)}<details class="references"><summary>地图点位来源</summary><div>${g.overview.geo.map(p=>link(p.label,p.source)).join(' · ')}</div></details>`;
+    get('jump-stop').onchange=e=>{if(e.target.value!=='')location.hash=stopHash(g,Number(e.target.value));};createMap(g);
   }
+
   function showPhoto(i){
     photoIndex=(i+lightbox.length)%lightbox.length;const p=lightbox[photoIndex];
     get('viewer-image').src=`photos/${p.file}`;get('viewer-image').alt=p.title;
     get('viewer-count').textContent=`${photoIndex+1} / ${lightbox.length}`;
-    get('viewer-caption').innerHTML=`<strong>${esc(p.title)}</strong><small>${esc(p.spot)} · ${esc(p.period)} · ${esc(p.timeEvidence)}</small><small>摄影 ${esc(p.author)} · ${link(p.license,p.licenseUrl)} · ${link('原图',p.source)}</small>`;
+    const row=active.plan[lightboxStages[photoIndex]];
+    get('viewer-caption').innerHTML=`<small>第 ${lightboxStages[photoIndex]+1} 站 · ${esc(row[1])} · ${esc(row[2])}</small><strong>${esc(p.title)}</strong><small>${esc(p.spot)} · ${esc(p.period)} · ${esc(p.timeEvidence)}</small><small>摄影 ${esc(p.author)} · ${link(p.license,p.licenseUrl)} · ${link('原图',p.source)}</small>`;
   }
   function selectHash(scroll){
     const [routeHash,chapter]=location.hash.split('/');
     const g=routes.find(r=>routeRef(r.id)===routeHash);
     if(g){
       if(active!==g)renderRoute(g);
-      const target=chapter?get(chapter+'-section'):get('details');
+      const firstShare=g.stops.findIndex(s=>s.shares.length);
+      const target=chapter==='social'?get('stop-'+(firstShare+1)+'-section'):chapter?get(chapter+'-section'):get('overview-section');
       if(scroll&&target)target.scrollIntoView({block:'start'});
     }
     else if(!active)renderRoute(routes[0]);
@@ -193,7 +226,12 @@
     const choice=event.target.closest('[data-gallery]');
     if(choice){refreshGallery(active,choice.dataset.gallery);return;}
     const picture=event.target.closest('[data-photo]');
-    if(picture){lightbox=album(active.id);showPhoto(lightbox.findIndex(p=>p.file===picture.dataset.photo));viewer.showModal();return;}
+    if(picture){
+      const buttons=[...get('plan-section').querySelectorAll('figure:not([hidden]) button[data-photo]')];
+      lightbox=buttons.map(b=>photoByFile.get(b.dataset.photo));
+      lightboxStages=buttons.map(b=>Number(b.closest('[data-stop]').dataset.stop)-1);
+      showPhoto(buttons.indexOf(picture));viewer.showModal();return;
+    }
     const anchor=event.target.closest('a[href^="#route-"]');if(anchor&&anchor.hash===location.hash)selectHash(true);
   });
   get('viewer-close').onclick=()=>viewer.close();get('viewer-prev').onclick=()=>showPhoto(photoIndex-1);get('viewer-next').onclick=()=>showPhoto(photoIndex+1);
@@ -201,7 +239,7 @@
   get('filters').onclick=e=>{const b=e.target.closest('[data-filter]');if(b){filter=b.dataset.filter;renderOverview();get('filters').querySelector('[aria-pressed="true"]').focus({preventScroll:true});}};
   get('route-select').innerHTML=groupList.slice(1).map(p=>`<optgroup label="${p}">${routes.filter(g=>g.province===p).map(g=>`<option value="${g.id}">${esc(g.city+' · '+g.name)}</option>`).join('')}</optgroup>`).join('');
   get('route-select').onchange=e=>{location.hash=routeRef(e.target.value);};
-  get('scope').textContent=`${routes.length} 条路线，${photos.length} 张实景照片。上海 3 条本地线，江苏、浙江、安徽各选 3 座城市。点路线名看分时相册、线路地图和行程。步行预算含当天逛街，累计爬升按已标出的山路估算。`;
+  get('scope').textContent=`${routes.length} 条路线，${photos.length} 张实景照片。上海 3 条本地线，江苏、浙江、安徽各选 3 座城市。点路线名先看全程与地图，再从第一站按时间往下看。步行预算含当天逛街，累计爬升按已标出的山路估算。`;
   get('credits').innerHTML=photos.map(p=>`<li>${esc(p.title)} · ${esc(p.author)} · ${link(p.license,p.licenseUrl)} · ${link('来源',p.source)}</li>`).join('');
   renderOverview();selectHash(true);window.addEventListener('hashchange',()=>selectHash(true));
 })();
