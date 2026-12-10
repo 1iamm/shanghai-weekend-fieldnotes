@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#173931">
-<title>周末出走｜上海出发三小时旅行手册</title>
+<title>周末出走｜上海杨浦家门出发旅行手册</title>
 <meta name="description" content="上海、江苏、浙江、安徽周末行程。逐站实景、地图、天气穿衣、装备、餐饮价格、车票与出发时间。">
-<link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="style.css?v=ed531fe4f">
-<script defer src="vendor/leaflet/leaflet.js"></script><script defer src="routes.js?v=44bcb01a2"></script><script defer src="forecast.js?v=fda11ea45"></script><script defer src="media.js?v=28fe967a3"></script><script defer src="app.js?v=ee8870b13"></script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="style.css?v=5f424077f">
+<script defer src="vendor/leaflet/leaflet.js"></script><script defer src="routes.js?v=8e56b139d"></script><script defer src="forecast.js?v=fda11ea45"></script><script defer src="media.js?v=28fe967a3"></script><script defer src="app.js?v=de99b17d7"></script>
 </head>
 <body><a class="skip" href="#compare">跳到路线总表</a>
 <header class="mast"><div class="wrap navrow"><a class="brand" href="#top"><i class="brand-icon" aria-hidden="true"><b></b><b></b><b></b></i>周末出走</a><nav aria-label="页内导航"><a href="#compare">总览</a><a href="#destinations">看图</a><a href="#details">分地手册</a></nav></div></header>
 <main id="top">
-<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><div class="departure"><i></i>2026.12.12 — 12.13</div><h1 id="page-title">上海出发，<br>三小时周末<span>。</span></h1><p>上海本地 · 江苏 · 浙江 · 安徽<br>沿途实景、天气、地图和每一笔预算。</p><a class="hero-button" href="#compare">比较周末路线</a></div><div class="hero-image"><img src="photos/hangzhou-1.webp" alt="杭州九溪烟树的林间水岸，拍摄于秋季" fetchpriority="high" width="1280" height="960"><div class="hero-caption"><span class="pin"></span> 杭州 · 九溪烟树实景</div></div></section>
+<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><div class="departure"><i></i>2026.12.12 — 12.13</div><h1 id="page-title">从家出发，<br>周末去哪<span>。</span></h1><p>上海本地 · 江苏 · 浙江 · 安徽<br>先算到车站的时间，再选周末目的地。</p><a class="hero-button" href="#compare">比较周末路线</a></div><div class="hero-image"><img src="photos/hangzhou-1.webp" alt="杭州九溪烟树的林间水岸，拍摄于秋季" fetchpriority="high" width="1280" height="960"><div class="hero-caption"><span class="pin"></span> 杭州 · 九溪烟树实景</div></div></section>
 <section id="compare" class="wrap band"><div class="section-head"><div><p class="kicker">总览 · 12 月 12 日至 13 日</p><h2>先选目的地</h2></div><div id="filters" class="filters" role="group" aria-label="按省市筛选"></div></div>
-<p class="explain" id="scope"></p><div class="week-picks"><a href="#route-sheshan"><b>只想爬点山</b><span>佘山竹林，地铁出发</span></a><a href="#route-hangzhou"><b>想走一条长些的线</b><span>九溪到龙井村，溪谷线约 4.4 公里</span></a><a href="#route-nanjing"><b>想住一晚</b><span>周六湖岸，周日室内逛德基</span></a></div><p class="mobile-hint">左右滑动总表，看里程、天气和人均预算。</p>
-<div class="table-scroll" tabindex="0" aria-label="路线总表，窄屏可横向滑动" role="region"><table class="compare-table"><thead><tr><th>省市 / 路线</th><th>行程与强度</th><th>单程用时（含接驳）</th><th>全程步行 / 地形</th><th>周六天气</th><th>周日天气</th><th>人均预算</th></tr></thead><tbody id="comparison"></tbody></table></div>
-<p class="fine">去程从上海所列站点出发至首个游玩点；返程从末站动身到上海，含当地接驳及表内候车。部分安徽路线接近3小时，需看实时公交。从家到上海车站的时间请另加。预算按成人、人民币计算，双人同行分摊一间客房，购物金额自选。</p></section>
+<p class="explain" id="scope"></p><section class="hub-comparison"><h3>先算到高铁站的成本</h3><div class="table-scroll"><table class="home-segments"><thead><tr><th>上海铁路枢纽 / 目的地</th><th>地铁怎么坐</th><th>家门到国铁安检口</th><th>地铁单程 / 往返每人</th><th>去程打车测算</th></tr></thead><tbody id="hub-comparison"></tbody></table></div><p class="fine">以爱国路站附近为起点，先走 8–15 分钟。到国铁安检口之后再留 25–46 分钟安检、候车和上车，具体按下方车次。打车按周末日间巡游车计价，网约车以下单时报价为准。</p></section>
+<label class="time-filter">按家门用时筛选 <select id="time-filter"><option value="all">全部，含超时备选</option><option value="both">去返各自不超过 3 小时</option><option value="out">去程不超过 3 小时</option></select></label><div class="week-picks"><a href="#route-sheshan"><b>只想爬点山</b><span>佘山竹林，地铁出发</span></a><a href="#route-suzhou"><b>想坐高铁登山</b><span>从上海站出发，去灵岩山和木渎</span></a><a href="#route-westbund"><b>想晚点出门</b><span>12号线直达西岸，09:10 出门</span></a></div><p class="mobile-hint">左右滑动总表，看里程、天气和人均预算。</p>
+<div class="table-scroll" tabindex="0" aria-label="路线总表，窄屏可横向滑动" role="region"><table class="compare-table"><thead><tr><th>省市 / 路线</th><th>行程与强度</th><th>家门往返（分开计时）</th><th>目的地步行 / 地形</th><th>周六天气</th><th>周日天气</th><th>含上海接驳的人均预算</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<p class="fine">按 12 月 12–13 日公共交通行程估算，包含从住处步行、地铁换乘、高铁安检候车及抵达后的接驳。按各时间区间上限判断是否符合三小时。预算按成人、两人分摊一间客房计算，页面另列去高铁站打车的整车价格。</p></section>
 <section id="destinations" class="comparison"><div class="wrap"><div class="section-head"><div><p class="kicker">目的地实景</p><h2>看风景，选路线</h2></div><span id="filter-count" aria-live="polite"></span></div><div id="cards" class="cards"></div></div></section>
 <section id="details" class="wrap band detail"><div class="section-head"><div><p class="kicker">分地手册</p><h2>目的地行程手册</h2></div><label class="destination-select">跳到目的地 <select id="route-select"></select></label></div><article id="route-content"></article></section>
 </main><footer><div class="wrap"><div class="footer-line"><b>周末出走</b><span>行程与价格核对于 2026 年 12 月 10 日</span></div><details id="credit"><summary>摄影、底图与使用许可</summary><p>实景照片按所列许可缩放、转为 WebP，部分版式裁切。季节与商户陈列以拍摄当时为准。地图数据 © OpenStreetMap contributors，点位也参考 Wikidata。</p><ul id="credits"></ul></details></div></footer>
